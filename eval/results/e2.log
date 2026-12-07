@@ -1,0 +1,121 @@
+{'variant': 'zero_shot'} T076 ok=True all=True 8.52s
+{'variant': 'zero_shot'} T077 ok=True all=True 6.49s
+{'variant': 'zero_shot'} T078 ok=True all=False 5.68s
+{'variant': 'zero_shot'} T079 ok=True all=False 6.44s
+{'variant': 'zero_shot'} T080 ok=True all=True 5.85s
+{'variant': 'zero_shot'} T081 ok=True all=True 5.54s
+{'variant': 'zero_shot'} T082 ok=True all=True 6.18s
+{'variant': 'zero_shot'} T083 ok=True all=True 6.17s
+{'variant': 'zero_shot'} T084 ok=True all=True 6.03s
+{'variant': 'zero_shot'} T085 ok=True all=False 5.64s
+{'variant': 'zero_shot'} T086 ok=True all=False 6.75s
+{'variant': 'zero_shot'} T087 ok=True all=False 7.04s
+{'variant': 'zero_shot'} T088 ok=True all=True 6.03s
+{'variant': 'zero_shot'} T089 ok=True all=False 5.47s
+{'variant': 'zero_shot'} T090 ok=True all=True 6.03s
+{'variant': 'zero_shot'} T001 ok=True all=True 6.13s
+{'variant': 'zero_shot'} T002 ok=True all=True 6.54s
+{'variant': 'zero_shot'} T021 ok=True all=True 6.45s
+{'variant': 'zero_shot'} T022 ok=True all=True 6.02s
+{'variant': 'zero_shot'} T036 ok=True all=True 6.4s
+{'variant': 'zero_shot'} T037 ok=True all=True 6.16s
+{'variant': 'zero_shot'} T051 ok=True all=False 6.5s
+{'variant': 'zero_shot'} T052 ok=True all=True 6.36s
+{'variant': 'few_shot'} T076 ok=True all=False 7.82s
+{'variant': 'few_shot'} T077 ok=True all=True 6.34s
+{'variant': 'few_shot'} T078 ok=True all=False 5.63s
+{'variant': 'few_shot'} T079 ok=True all=False 6.1s
+{'variant': 'few_shot'} T080 ok=True all=True 5.62s
+{'variant': 'few_shot'} T081 ok=True all=True 5.66s
+{'variant': 'few_shot'} T082 ok=True all=True 6.2s
+{'variant': 'few_shot'} T083 ok=True all=True 5.94s
+{'variant': 'few_shot'} T084 ok=True all=True 6.29s
+{'variant': 'few_shot'} T085 ok=True all=False 5.05s
+{'variant': 'few_shot'} T086 ok=True all=False 5.98s
+{'variant': 'few_shot'} T087 ok=True all=False 5.84s
+{'variant': 'few_shot'} T088 ok=True all=True 5.71s
+{'variant': 'few_shot'} T089 ok=True all=False 4.59s
+{'variant': 'few_shot'} T090 ok=True all=True 6.0s
+{'variant': 'few_shot'} T001 ok=True all=True 5.84s
+{'variant': 'few_shot'} T002 ok=True all=True 6.33s
+{'variant': 'few_shot'} T021 ok=True all=True 6.16s
+{'variant': 'few_shot'} T022 ok=True all=True 5.62s
+{'variant': 'few_shot'} T036 ok=True all=True 6.34s
+{'variant': 'few_shot'} T037 ok=True all=True 5.91s
+{'variant': 'few_shot'} T051 ok=True all=False 6.4s
+{'variant': 'few_shot'} T052 ok=True all=False 5.63s
+{'variant': 'cot'} T076 ok=True all=True 21.13s
+{'variant': 'cot'} T077 ok=True all=True 14.01s
+{'variant': 'cot'} T078 ok=True all=False 13.82s
+{'variant': 'cot'} T079 ok=True all=False 6.46s
+{'variant': 'cot'} T080 ok=True all=True 5.92s
+{'variant': 'cot'} T081 ok=True all=True 14.05s
+{'variant': 'cot'} T082 ok=True all=True 6.34s
+{'variant': 'cot'} T083 ok=True all=True 14.37s
+{'variant': 'cot'} T084 ok=True all=True 5.99s
+{'variant': 'cot'} T085 ok=True all=False 14.43s
+{'variant': 'cot'} T086 ok=True all=False 15.53s
+{'variant': 'cot'} T087 ok=True all=False 13.44s
+{'variant': 'cot'} T088 ok=True all=True 15.76s
+{'variant': 'cot'} T089 ok=True all=False 12.39s
+{'variant': 'cot'} T090 ok=True all=True 6.45s
+{'variant': 'cot'} T001 ok=True all=True 21.94s
+{'variant': 'cot'} T002 ok=True all=True 9.1s
+{'variant': 'cot'} T021 ok=True all=True 8.49s
+{'variant': 'cot'} T022 ok=True all=True 16.06s
+{'variant': 'cot'} T036 ok=True all=True 18.65s
+{'variant': 'cot'} T037 ok=True all=True 7.46s
+{'variant': 'cot'} T051 ok=True all=False 18.42s
+{'variant': 'cot'} T052 ok=True all=False 7.75s
+{
+  "zero_shot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 1,
+      "age": 1,
+      "province": 0.696,
+      "date": 0.957,
+      "all": 0.696
+    },
+    "latency_s": {
+      "mean": 6.28,
+      "median": 6.17,
+      "p90": 6.54,
+      "max": 8.52
+    }
+  },
+  "few_shot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 5.96,
+      "median": 5.94,
+      "p90": 6.34,
+      "max": 7.82
+    }
+  },
+  "cot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.696,
+      "date": 0.957,
+      "all": 0.652
+    },
+    "latency_s": {
+      "mean": 12.52,
+      "median": 13.82,
+      "p90": 18.42,
+      "max": 21.94
+    }
+  }
+}
+
+e2 terminado en 9.5 min

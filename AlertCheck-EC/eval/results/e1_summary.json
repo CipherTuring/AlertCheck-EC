@@ -1,0 +1,80 @@
+{
+  "deterministic": {
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "top_k": 20,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 5.94,
+      "median": 5.93,
+      "p90": 6.31,
+      "max": 7.81
+    },
+    "accuracy_per_run": [
+      0.609,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.0,
+    "identical_outputs_across_runs": 1
+  },
+  "balanced": {
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 40,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 6.1,
+      "median": 5.98,
+      "p90": 6.71,
+      "max": 7.83
+    },
+    "accuracy_per_run": [
+      0.609,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.0,
+    "identical_outputs_across_runs": 0.783
+  },
+  "creative": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 100,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.638,
+      "date": 1,
+      "all": 0.594
+    },
+    "latency_s": {
+      "mean": 5.98,
+      "median": 5.95,
+      "p90": 6.43,
+      "max": 8.16
+    },
+    "accuracy_per_run": [
+      0.565,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.02,
+    "identical_outputs_across_runs": 0.696
+  }
+}

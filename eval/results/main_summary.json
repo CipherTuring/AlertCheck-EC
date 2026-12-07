@@ -1,0 +1,88 @@
+{
+  "n_cases": 90,
+  "n_alerts": 75,
+  "router_accuracy": 1.0,
+  "router_accuracy_by_route": {
+    "verify_alert": 1,
+    "follow_up": 1,
+    "out_of_scope": 1
+  },
+  "macro_f1": 0.988,
+  "accuracy": 0.987,
+  "false_confirmed_rate": 0.0,
+  "f1_per_class": {
+    "Confirmed": 0.979,
+    "Altered": 0.974,
+    "Outdated": 1.0,
+    "Not found": 1.0
+  },
+  "confusion": {
+    "Confirmed": {
+      "Confirmed": 23,
+      "Altered": 1,
+      "Outdated": 0,
+      "Not found": 0
+    },
+    "Altered": {
+      "Confirmed": 0,
+      "Altered": 19,
+      "Outdated": 0,
+      "Not found": 0
+    },
+    "Outdated": {
+      "Confirmed": 0,
+      "Altered": 0,
+      "Outdated": 19,
+      "Not found": 0
+    },
+    "Not found": {
+      "Confirmed": 0,
+      "Altered": 0,
+      "Outdated": 0,
+      "Not found": 13
+    }
+  },
+  "field_accuracy": {
+    "name": 0.987,
+    "age": 1,
+    "province": 0.973,
+    "date": 0.987,
+    "all": 0.947
+  },
+  "by_difficulty": {
+    "template": {
+      "macro_f1": 1.0,
+      "accuracy": 1.0,
+      "false_confirmed_rate": 0.0,
+      "n": 60
+    },
+    "hard": {
+      "macro_f1": 0.936,
+      "accuracy": 0.933,
+      "false_confirmed_rate": 0.0,
+      "n": 15
+    }
+  },
+  "time_to_verdict_s": {
+    "mean": 8.93,
+    "median": 8.66,
+    "p90": 10.42,
+    "max": 13.79
+  },
+  "total_s_alerts": {
+    "mean": 20.0,
+    "median": 19.38,
+    "p90": 23.32,
+    "max": 30.76
+  },
+  "total_s_follow_up": {
+    "mean": 16.6,
+    "median": 15.29,
+    "p90": 15.71,
+    "max": 29.69
+  },
+  "llm_calls_mean": 2.01,
+  "retries_used": 25,
+  "llm_extract_failures": 0,
+  "errors": 0
+}

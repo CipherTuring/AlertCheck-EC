@@ -1,0 +1,301 @@
+design,id,difficulty,expected,verdict,llm_calls,latency_s
+baseline_llm,T001,template,Confirmed,Altered,1,6.81
+simple_chain,T001,template,Confirmed,Confirmed,1,10.01
+baseline_llm,T002,template,Confirmed,Outdated,1,6.91
+simple_chain,T002,template,Confirmed,Confirmed,1,10.16
+baseline_llm,T003,template,Confirmed,Outdated,1,6.84
+simple_chain,T003,template,Confirmed,Confirmed,1,10.28
+baseline_llm,T004,template,Confirmed,Confirmed,1,6.47
+simple_chain,T004,template,Confirmed,Confirmed,1,9.73
+baseline_llm,T005,template,Confirmed,Altered,1,7.43
+simple_chain,T005,template,Confirmed,Confirmed,1,10.54
+baseline_llm,T006,template,Confirmed,Confirmed,1,6.95
+simple_chain,T006,template,Confirmed,Confirmed,1,10.56
+baseline_llm,T007,template,Confirmed,Confirmed,1,7.51
+simple_chain,T007,template,Confirmed,Not found,1,9.55
+baseline_llm,T008,template,Confirmed,Confirmed,1,6.27
+simple_chain,T008,template,Confirmed,Confirmed,1,9.88
+baseline_llm,T009,template,Confirmed,Confirmed,1,7.53
+simple_chain,T009,template,Confirmed,Confirmed,1,10.06
+baseline_llm,T010,template,Confirmed,Altered,1,6.93
+simple_chain,T010,template,Confirmed,Confirmed,1,11.37
+baseline_llm,T011,template,Confirmed,Confirmed,1,4.46
+simple_chain,T011,template,Confirmed,Confirmed,1,9.01
+baseline_llm,T012,template,Confirmed,Altered,1,8.02
+simple_chain,T012,template,Confirmed,Confirmed,1,10.69
+baseline_llm,T013,template,Confirmed,Altered,1,8.65
+simple_chain,T013,template,Confirmed,Not found,1,13.5
+baseline_llm,T014,template,Confirmed,Confirmed,1,9.61
+simple_chain,T014,template,Confirmed,Confirmed,1,13.71
+baseline_llm,T015,template,Confirmed,Confirmed,1,7.75
+simple_chain,T015,template,Confirmed,Confirmed,1,12.42
+baseline_llm,T016,template,Confirmed,Altered,1,9.38
+simple_chain,T016,template,Confirmed,Confirmed,1,10.47
+baseline_llm,T017,template,Confirmed,Altered,1,7.07
+simple_chain,T017,template,Confirmed,Confirmed,1,11.17
+baseline_llm,T018,template,Confirmed,Confirmed,1,6.82
+simple_chain,T018,template,Confirmed,Confirmed,1,11.36
+baseline_llm,T019,template,Confirmed,Confirmed,1,7.46
+simple_chain,T019,template,Confirmed,Not found,1,11.42
+baseline_llm,T020,template,Confirmed,Confirmed,1,6.37
+simple_chain,T020,template,Confirmed,Confirmed,1,10.05
+baseline_llm,T021,template,Altered,Confirmed,1,6.58
+simple_chain,T021,template,Altered,Not found,1,10.33
+baseline_llm,T022,template,Altered,Confirmed,1,6.59
+simple_chain,T022,template,Altered,Not found,1,9.56
+baseline_llm,T023,template,Altered,Altered,1,6.89
+simple_chain,T023,template,Altered,Altered,1,10.05
+baseline_llm,T024,template,Altered,Confirmed,1,6.64
+simple_chain,T024,template,Altered,Altered,1,9.46
+baseline_llm,T025,template,Altered,Altered,1,6.78
+simple_chain,T025,template,Altered,Not found,1,9.88
+baseline_llm,T026,template,Altered,Altered,1,6.79
+simple_chain,T026,template,Altered,Altered,1,10.06
+baseline_llm,T027,template,Altered,Confirmed,1,7.18
+simple_chain,T027,template,Altered,Not found,1,10.6
+baseline_llm,T028,template,Altered,Outdated,1,7.1
+simple_chain,T028,template,Altered,Not found,1,10.44
+baseline_llm,T029,template,Altered,Altered,1,7.11
+simple_chain,T029,template,Altered,Altered,1,10.86
+baseline_llm,T030,template,Altered,Confirmed,1,6.5
+simple_chain,T030,template,Altered,Not found,1,9.75
+baseline_llm,T031,template,Altered,Confirmed,1,6.4
+simple_chain,T031,template,Altered,Not found,1,10.41
+baseline_llm,T032,template,Altered,Confirmed,1,6.44
+simple_chain,T032,template,Altered,Altered,1,9.74
+baseline_llm,T033,template,Altered,Confirmed,1,6.77
+simple_chain,T033,template,Altered,Altered,1,9.93
+baseline_llm,T034,template,Altered,Confirmed,1,6.78
+simple_chain,T034,template,Altered,Not found,1,10.33
+baseline_llm,T035,template,Altered,Altered,1,4.66
+simple_chain,T035,template,Altered,Altered,1,7.34
+baseline_llm,T036,template,Outdated,Altered,1,6.77
+simple_chain,T036,template,Outdated,Outdated,1,10.55
+baseline_llm,T037,template,Outdated,Altered,1,6.92
+simple_chain,T037,template,Outdated,Outdated,1,9.54
+baseline_llm,T038,template,Outdated,Confirmed,1,6.73
+simple_chain,T038,template,Outdated,Outdated,1,10.0
+baseline_llm,T039,template,Outdated,Confirmed,1,6.7
+simple_chain,T039,template,Outdated,Outdated,1,10.13
+baseline_llm,T040,template,Outdated,Confirmed,1,6.39
+simple_chain,T040,template,Outdated,Outdated,1,9.94
+baseline_llm,T041,template,Outdated,Altered,1,6.75
+simple_chain,T041,template,Outdated,Not found,1,10.07
+baseline_llm,T042,template,Outdated,Confirmed,1,6.52
+simple_chain,T042,template,Outdated,Outdated,1,9.96
+baseline_llm,T043,template,Outdated,Confirmed,1,6.45
+simple_chain,T043,template,Outdated,Outdated,1,9.98
+baseline_llm,T044,template,Outdated,Altered,1,6.52
+simple_chain,T044,template,Outdated,Not found,1,10.41
+baseline_llm,T045,template,Outdated,Altered,1,4.21
+simple_chain,T045,template,Outdated,Not found,1,7.97
+baseline_llm,T046,template,Outdated,Confirmed,1,6.19
+simple_chain,T046,template,Outdated,Outdated,1,10.03
+baseline_llm,T047,template,Outdated,Confirmed,1,7.2
+simple_chain,T047,template,Outdated,Not found,1,11.37
+baseline_llm,T048,template,Outdated,Confirmed,1,7.15
+simple_chain,T048,template,Outdated,Outdated,1,10.54
+baseline_llm,T049,template,Outdated,Confirmed,1,4.51
+simple_chain,T049,template,Outdated,Outdated,1,9.86
+baseline_llm,T050,template,Outdated,Confirmed,1,4.17
+simple_chain,T050,template,Outdated,Outdated,1,8.04
+baseline_llm,T051,template,Not found,Altered,1,6.9
+simple_chain,T051,template,Not found,Not found,1,10.41
+baseline_llm,T052,template,Not found,Confirmed,1,6.89
+simple_chain,T052,template,Not found,Not found,1,10.62
+baseline_llm,T053,template,Not found,Altered,1,7.18
+simple_chain,T053,template,Not found,Not found,1,9.92
+baseline_llm,T054,template,Not found,Confirmed,1,4.61
+simple_chain,T054,template,Not found,Not found,1,8.29
+baseline_llm,T055,template,Not found,Confirmed,1,7.1
+simple_chain,T055,template,Not found,Not found,1,10.58
+baseline_llm,T056,template,Not found,Confirmed,1,4.64
+simple_chain,T056,template,Not found,Not found,1,8.61
+baseline_llm,T057,template,Not found,Confirmed,1,6.75
+simple_chain,T057,template,Not found,Not found,1,10.46
+baseline_llm,T058,template,Not found,Confirmed,1,6.85
+simple_chain,T058,template,Not found,Not found,1,10.26
+baseline_llm,T059,template,Not found,Confirmed,1,6.85
+simple_chain,T059,template,Not found,Not found,1,11.03
+baseline_llm,T060,template,Not found,Confirmed,1,4.22
+simple_chain,T060,template,Not found,Not found,1,8.94
+baseline_llm,T076,hard,Confirmed,Confirmed,1,7.15
+simple_chain,T076,hard,Confirmed,Confirmed,1,10.06
+baseline_llm,T077,hard,Confirmed,Confirmed,1,4.32
+simple_chain,T077,hard,Confirmed,Confirmed,1,8.72
+baseline_llm,T078,hard,Confirmed,Confirmed,1,4.43
+simple_chain,T078,hard,Confirmed,Not found,1,7.74
+baseline_llm,T079,hard,Confirmed,Confirmed,1,6.97
+simple_chain,T079,hard,Confirmed,Not found,1,10.34
+baseline_llm,T080,hard,Altered,Confirmed,1,6.75
+simple_chain,T080,hard,Altered,Not found,1,9.95
+baseline_llm,T081,hard,Altered,Confirmed,1,4.01
+simple_chain,T081,hard,Altered,Altered,1,7.93
+baseline_llm,T082,hard,Altered,Confirmed,1,6.79
+simple_chain,T082,hard,Altered,Not found,1,10.56
+baseline_llm,T083,hard,Altered,Confirmed,1,4.21
+simple_chain,T083,hard,Altered,Altered,1,8.43
+baseline_llm,T084,hard,Outdated,Altered,1,7.01
+simple_chain,T084,hard,Outdated,Outdated,1,10.19
+baseline_llm,T085,hard,Outdated,Confirmed,1,6.48
+simple_chain,T085,hard,Outdated,Outdated,1,8.93
+baseline_llm,T086,hard,Outdated,Confirmed,1,6.6
+simple_chain,T086,hard,Outdated,Outdated,1,10.34
+baseline_llm,T087,hard,Outdated,Confirmed,1,6.82
+simple_chain,T087,hard,Outdated,Not found,1,10.21
+baseline_llm,T088,hard,Not found,Altered,1,7.01
+simple_chain,T088,hard,Not found,Not found,1,10.11
+baseline_llm,T089,hard,Not found,Confirmed,1,6.98
+simple_chain,T089,hard,Not found,Not found,1,8.66
+baseline_llm,T090,hard,Not found,Altered,1,7.02
+simple_chain,T090,hard,Not found,Not found,1,10.73
+langgraph_agent,T001,template,Confirmed,Confirmed,2,24.23
+agent_no_retry,T001,template,Confirmed,Confirmed,2,24.23
+langgraph_agent,T002,template,Confirmed,Confirmed,2,26.15
+agent_no_retry,T002,template,Confirmed,Confirmed,2,26.15
+langgraph_agent,T003,template,Confirmed,Confirmed,2,30.76
+agent_no_retry,T003,template,Confirmed,Confirmed,2,30.76
+langgraph_agent,T004,template,Confirmed,Confirmed,2,23.5
+agent_no_retry,T004,template,Confirmed,Confirmed,2,23.5
+langgraph_agent,T005,template,Confirmed,Confirmed,2,24.65
+agent_no_retry,T005,template,Confirmed,Confirmed,2,24.65
+langgraph_agent,T006,template,Confirmed,Confirmed,2,21.79
+agent_no_retry,T006,template,Confirmed,Confirmed,2,21.79
+langgraph_agent,T007,template,Confirmed,Confirmed,2,20.58
+agent_no_retry,T007,template,Confirmed,Confirmed,2,20.58
+langgraph_agent,T008,template,Confirmed,Confirmed,2,21.0
+agent_no_retry,T008,template,Confirmed,Confirmed,2,21.0
+langgraph_agent,T009,template,Confirmed,Confirmed,2,21.2
+agent_no_retry,T009,template,Confirmed,Confirmed,2,21.2
+langgraph_agent,T010,template,Confirmed,Confirmed,2,21.11
+agent_no_retry,T010,template,Confirmed,Confirmed,2,21.11
+langgraph_agent,T011,template,Confirmed,Confirmed,2,20.32
+agent_no_retry,T011,template,Confirmed,Confirmed,2,20.32
+langgraph_agent,T012,template,Confirmed,Confirmed,2,19.38
+agent_no_retry,T012,template,Confirmed,Confirmed,2,19.38
+langgraph_agent,T013,template,Confirmed,Confirmed,2,19.5
+agent_no_retry,T013,template,Confirmed,Confirmed,2,19.5
+langgraph_agent,T014,template,Confirmed,Confirmed,2,21.19
+agent_no_retry,T014,template,Confirmed,Confirmed,2,21.19
+langgraph_agent,T015,template,Confirmed,Confirmed,2,19.86
+agent_no_retry,T015,template,Confirmed,Confirmed,2,19.86
+langgraph_agent,T016,template,Confirmed,Confirmed,2,19.86
+agent_no_retry,T016,template,Confirmed,Confirmed,2,19.86
+langgraph_agent,T017,template,Confirmed,Confirmed,2,19.72
+agent_no_retry,T017,template,Confirmed,Confirmed,2,19.72
+langgraph_agent,T018,template,Confirmed,Confirmed,2,20.48
+agent_no_retry,T018,template,Confirmed,Confirmed,2,20.48
+langgraph_agent,T019,template,Confirmed,Confirmed,2,19.53
+agent_no_retry,T019,template,Confirmed,Confirmed,2,19.53
+langgraph_agent,T020,template,Confirmed,Confirmed,2,19.57
+agent_no_retry,T020,template,Confirmed,Confirmed,2,19.57
+langgraph_agent,T021,template,Altered,Altered,2,24.7
+agent_no_retry,T021,template,Altered,Not found,2,24.7
+langgraph_agent,T022,template,Altered,Altered,2,21.91
+agent_no_retry,T022,template,Altered,Not found,2,21.91
+langgraph_agent,T023,template,Altered,Altered,2,21.18
+agent_no_retry,T023,template,Altered,Altered,2,21.18
+langgraph_agent,T024,template,Altered,Altered,2,22.7
+agent_no_retry,T024,template,Altered,Altered,2,22.7
+langgraph_agent,T025,template,Altered,Altered,2,23.2
+agent_no_retry,T025,template,Altered,Not found,2,23.2
+langgraph_agent,T026,template,Altered,Altered,2,21.93
+agent_no_retry,T026,template,Altered,Altered,2,21.93
+langgraph_agent,T027,template,Altered,Altered,2,23.96
+agent_no_retry,T027,template,Altered,Not found,2,23.96
+langgraph_agent,T028,template,Altered,Altered,2,21.83
+agent_no_retry,T028,template,Altered,Not found,2,21.83
+langgraph_agent,T029,template,Altered,Altered,2,21.73
+agent_no_retry,T029,template,Altered,Altered,2,21.73
+langgraph_agent,T030,template,Altered,Altered,2,23.32
+agent_no_retry,T030,template,Altered,Not found,2,23.32
+langgraph_agent,T031,template,Altered,Altered,2,22.5
+agent_no_retry,T031,template,Altered,Not found,2,22.5
+langgraph_agent,T032,template,Altered,Altered,2,20.89
+agent_no_retry,T032,template,Altered,Altered,2,20.89
+langgraph_agent,T033,template,Altered,Altered,2,23.54
+agent_no_retry,T033,template,Altered,Altered,2,23.54
+langgraph_agent,T034,template,Altered,Altered,2,19.97
+agent_no_retry,T034,template,Altered,Not found,2,19.97
+langgraph_agent,T035,template,Altered,Altered,2,18.4
+agent_no_retry,T035,template,Altered,Altered,2,18.4
+langgraph_agent,T036,template,Outdated,Outdated,2,19.06
+agent_no_retry,T036,template,Outdated,Outdated,2,19.06
+langgraph_agent,T037,template,Outdated,Outdated,2,18.24
+agent_no_retry,T037,template,Outdated,Outdated,2,18.24
+langgraph_agent,T038,template,Outdated,Outdated,2,18.74
+agent_no_retry,T038,template,Outdated,Outdated,2,18.74
+langgraph_agent,T039,template,Outdated,Outdated,2,18.96
+agent_no_retry,T039,template,Outdated,Outdated,2,18.96
+langgraph_agent,T040,template,Outdated,Outdated,2,18.44
+agent_no_retry,T040,template,Outdated,Outdated,2,18.44
+langgraph_agent,T041,template,Outdated,Outdated,2,18.63
+agent_no_retry,T041,template,Outdated,Outdated,2,18.63
+langgraph_agent,T042,template,Outdated,Outdated,2,18.87
+agent_no_retry,T042,template,Outdated,Outdated,2,18.87
+langgraph_agent,T043,template,Outdated,Outdated,2,19.14
+agent_no_retry,T043,template,Outdated,Outdated,2,19.14
+langgraph_agent,T044,template,Outdated,Outdated,2,19.37
+agent_no_retry,T044,template,Outdated,Outdated,2,19.37
+langgraph_agent,T045,template,Outdated,Outdated,2,18.01
+agent_no_retry,T045,template,Outdated,Outdated,2,18.01
+langgraph_agent,T046,template,Outdated,Outdated,2,18.62
+agent_no_retry,T046,template,Outdated,Outdated,2,18.62
+langgraph_agent,T047,template,Outdated,Outdated,2,18.79
+agent_no_retry,T047,template,Outdated,Outdated,2,18.79
+langgraph_agent,T048,template,Outdated,Outdated,2,18.15
+agent_no_retry,T048,template,Outdated,Outdated,2,18.15
+langgraph_agent,T049,template,Outdated,Outdated,2,20.41
+agent_no_retry,T049,template,Outdated,Outdated,2,20.41
+langgraph_agent,T050,template,Outdated,Outdated,2,16.86
+agent_no_retry,T050,template,Outdated,Outdated,2,16.86
+langgraph_agent,T051,template,Not found,Not found,2,19.56
+agent_no_retry,T051,template,Not found,Not found,2,19.56
+langgraph_agent,T052,template,Not found,Not found,2,17.23
+agent_no_retry,T052,template,Not found,Not found,2,17.23
+langgraph_agent,T053,template,Not found,Not found,2,17.73
+agent_no_retry,T053,template,Not found,Not found,2,17.73
+langgraph_agent,T054,template,Not found,Not found,2,19.31
+agent_no_retry,T054,template,Not found,Not found,2,19.31
+langgraph_agent,T055,template,Not found,Not found,2,18.43
+agent_no_retry,T055,template,Not found,Not found,2,18.43
+langgraph_agent,T056,template,Not found,Not found,2,17.5
+agent_no_retry,T056,template,Not found,Not found,2,17.5
+langgraph_agent,T057,template,Not found,Not found,2,17.07
+agent_no_retry,T057,template,Not found,Not found,2,17.07
+langgraph_agent,T058,template,Not found,Not found,2,17.25
+agent_no_retry,T058,template,Not found,Not found,2,17.25
+langgraph_agent,T059,template,Not found,Not found,2,18.03
+agent_no_retry,T059,template,Not found,Not found,2,18.03
+langgraph_agent,T060,template,Not found,Not found,2,17.88
+agent_no_retry,T060,template,Not found,Not found,2,17.88
+langgraph_agent,T076,hard,Confirmed,Confirmed,3,19.7
+agent_no_retry,T076,hard,Confirmed,Confirmed,3,19.7
+langgraph_agent,T077,hard,Confirmed,Confirmed,2,17.57
+agent_no_retry,T077,hard,Confirmed,Confirmed,2,17.57
+langgraph_agent,T078,hard,Confirmed,Altered,2,18.51
+agent_no_retry,T078,hard,Confirmed,Not found,2,18.51
+langgraph_agent,T079,hard,Confirmed,Confirmed,2,17.1
+agent_no_retry,T079,hard,Confirmed,Confirmed,2,17.1
+langgraph_agent,T080,hard,Altered,Altered,2,17.88
+agent_no_retry,T080,hard,Altered,Not found,2,17.88
+langgraph_agent,T081,hard,Altered,Altered,2,18.46
+agent_no_retry,T081,hard,Altered,Altered,2,18.46
+langgraph_agent,T082,hard,Altered,Altered,2,21.26
+agent_no_retry,T082,hard,Altered,Not found,2,21.26
+langgraph_agent,T083,hard,Altered,Altered,2,19.33
+agent_no_retry,T083,hard,Altered,Altered,2,19.33
+langgraph_agent,T084,hard,Outdated,Outdated,2,18.76
+agent_no_retry,T084,hard,Outdated,Outdated,2,18.76
+langgraph_agent,T085,hard,Outdated,Outdated,2,18.31
+agent_no_retry,T085,hard,Outdated,Not found,2,18.31
+langgraph_agent,T086,hard,Outdated,Outdated,2,18.95
+agent_no_retry,T086,hard,Outdated,Outdated,2,18.95
+langgraph_agent,T087,hard,Outdated,Outdated,2,18.68
+agent_no_retry,T087,hard,Outdated,Outdated,2,18.68
+langgraph_agent,T088,hard,Not found,Not found,2,15.68
+agent_no_retry,T088,hard,Not found,Not found,2,15.68
+langgraph_agent,T089,hard,Not found,Not found,2,15.85
+agent_no_retry,T089,hard,Not found,Not found,2,15.85
+langgraph_agent,T090,hard,Not found,Not found,2,17.35
+agent_no_retry,T090,hard,Not found,Not found,2,17.35

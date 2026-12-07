@@ -1,0 +1,289 @@
+{'config': 'deterministic', 'run': 1} T076 ok=True all=False 7.64s
+{'config': 'deterministic', 'run': 1} T077 ok=True all=True 6.28s
+{'config': 'deterministic', 'run': 1} T078 ok=True all=False 5.64s
+{'config': 'deterministic', 'run': 1} T079 ok=True all=False 5.94s
+{'config': 'deterministic', 'run': 1} T080 ok=True all=True 5.65s
+{'config': 'deterministic', 'run': 1} T081 ok=True all=True 5.49s
+{'config': 'deterministic', 'run': 1} T082 ok=True all=True 6.01s
+{'config': 'deterministic', 'run': 1} T083 ok=True all=True 5.84s
+{'config': 'deterministic', 'run': 1} T084 ok=True all=True 5.84s
+{'config': 'deterministic', 'run': 1} T085 ok=True all=False 5.08s
+{'config': 'deterministic', 'run': 1} T086 ok=True all=False 5.91s
+{'config': 'deterministic', 'run': 1} T087 ok=True all=False 6.0s
+{'config': 'deterministic', 'run': 1} T088 ok=True all=True 5.74s
+{'config': 'deterministic', 'run': 1} T089 ok=True all=False 4.6s
+{'config': 'deterministic', 'run': 1} T090 ok=True all=True 5.95s
+{'config': 'deterministic', 'run': 1} T001 ok=True all=True 6.16s
+{'config': 'deterministic', 'run': 1} T002 ok=True all=True 6.27s
+{'config': 'deterministic', 'run': 1} T021 ok=True all=True 6.17s
+{'config': 'deterministic', 'run': 1} T022 ok=True all=True 5.71s
+{'config': 'deterministic', 'run': 1} T036 ok=True all=True 6.44s
+{'config': 'deterministic', 'run': 1} T037 ok=True all=True 5.62s
+{'config': 'deterministic', 'run': 1} T051 ok=True all=False 6.23s
+{'config': 'deterministic', 'run': 1} T052 ok=True all=False 5.57s
+{'config': 'deterministic', 'run': 2} T076 ok=True all=False 7.75s
+{'config': 'deterministic', 'run': 2} T077 ok=True all=True 6.31s
+{'config': 'deterministic', 'run': 2} T078 ok=True all=False 5.71s
+{'config': 'deterministic', 'run': 2} T079 ok=True all=False 5.93s
+{'config': 'deterministic', 'run': 2} T080 ok=True all=True 5.68s
+{'config': 'deterministic', 'run': 2} T081 ok=True all=True 5.83s
+{'config': 'deterministic', 'run': 2} T082 ok=True all=True 6.1s
+{'config': 'deterministic', 'run': 2} T083 ok=True all=True 5.98s
+{'config': 'deterministic', 'run': 2} T084 ok=True all=True 5.99s
+{'config': 'deterministic', 'run': 2} T085 ok=True all=False 5.15s
+{'config': 'deterministic', 'run': 2} T086 ok=True all=False 6.13s
+{'config': 'deterministic', 'run': 2} T087 ok=True all=False 5.81s
+{'config': 'deterministic', 'run': 2} T088 ok=True all=True 5.82s
+{'config': 'deterministic', 'run': 2} T089 ok=True all=False 4.69s
+{'config': 'deterministic', 'run': 2} T090 ok=True all=True 6.02s
+{'config': 'deterministic', 'run': 2} T001 ok=True all=True 6.19s
+{'config': 'deterministic', 'run': 2} T002 ok=True all=True 6.28s
+{'config': 'deterministic', 'run': 2} T021 ok=True all=True 6.18s
+{'config': 'deterministic', 'run': 2} T022 ok=True all=True 5.66s
+{'config': 'deterministic', 'run': 2} T036 ok=True all=True 6.28s
+{'config': 'deterministic', 'run': 2} T037 ok=True all=True 5.92s
+{'config': 'deterministic', 'run': 2} T051 ok=True all=False 6.8s
+{'config': 'deterministic', 'run': 2} T052 ok=True all=False 5.58s
+{'config': 'deterministic', 'run': 3} T076 ok=True all=False 7.81s
+{'config': 'deterministic', 'run': 3} T077 ok=True all=True 6.27s
+{'config': 'deterministic', 'run': 3} T078 ok=True all=False 5.65s
+{'config': 'deterministic', 'run': 3} T079 ok=True all=False 6.04s
+{'config': 'deterministic', 'run': 3} T080 ok=True all=True 5.83s
+{'config': 'deterministic', 'run': 3} T081 ok=True all=True 5.49s
+{'config': 'deterministic', 'run': 3} T082 ok=True all=True 6.17s
+{'config': 'deterministic', 'run': 3} T083 ok=True all=True 5.91s
+{'config': 'deterministic', 'run': 3} T084 ok=True all=True 5.93s
+{'config': 'deterministic', 'run': 3} T085 ok=True all=False 5.06s
+{'config': 'deterministic', 'run': 3} T086 ok=True all=False 6.07s
+{'config': 'deterministic', 'run': 3} T087 ok=True all=False 5.83s
+{'config': 'deterministic', 'run': 3} T088 ok=True all=True 5.86s
+{'config': 'deterministic', 'run': 3} T089 ok=True all=False 4.63s
+{'config': 'deterministic', 'run': 3} T090 ok=True all=True 6.08s
+{'config': 'deterministic', 'run': 3} T001 ok=True all=True 6.03s
+{'config': 'deterministic', 'run': 3} T002 ok=True all=True 6.42s
+{'config': 'deterministic', 'run': 3} T021 ok=True all=True 6.18s
+{'config': 'deterministic', 'run': 3} T022 ok=True all=True 5.57s
+{'config': 'deterministic', 'run': 3} T036 ok=True all=True 6.31s
+{'config': 'deterministic', 'run': 3} T037 ok=True all=True 5.65s
+{'config': 'deterministic', 'run': 3} T051 ok=True all=False 6.26s
+{'config': 'deterministic', 'run': 3} T052 ok=True all=False 5.58s
+{'config': 'balanced', 'run': 1} T076 ok=True all=False 7.71s
+{'config': 'balanced', 'run': 1} T077 ok=True all=True 6.71s
+{'config': 'balanced', 'run': 1} T078 ok=True all=False 6.15s
+{'config': 'balanced', 'run': 1} T079 ok=True all=False 6.21s
+{'config': 'balanced', 'run': 1} T080 ok=True all=True 6.31s
+{'config': 'balanced', 'run': 1} T081 ok=True all=True 5.9s
+{'config': 'balanced', 'run': 1} T082 ok=True all=True 6.89s
+{'config': 'balanced', 'run': 1} T083 ok=True all=True 6.71s
+{'config': 'balanced', 'run': 1} T084 ok=True all=True 6.56s
+{'config': 'balanced', 'run': 1} T085 ok=True all=False 5.64s
+{'config': 'balanced', 'run': 1} T086 ok=True all=False 6.44s
+{'config': 'balanced', 'run': 1} T087 ok=True all=False 5.84s
+{'config': 'balanced', 'run': 1} T088 ok=True all=True 5.69s
+{'config': 'balanced', 'run': 1} T089 ok=True all=False 4.73s
+{'config': 'balanced', 'run': 1} T090 ok=True all=True 6.32s
+{'config': 'balanced', 'run': 1} T001 ok=True all=True 5.98s
+{'config': 'balanced', 'run': 1} T002 ok=True all=True 5.96s
+{'config': 'balanced', 'run': 1} T021 ok=True all=True 6.09s
+{'config': 'balanced', 'run': 1} T022 ok=True all=True 5.72s
+{'config': 'balanced', 'run': 1} T036 ok=True all=True 6.53s
+{'config': 'balanced', 'run': 1} T037 ok=True all=True 5.73s
+{'config': 'balanced', 'run': 1} T051 ok=True all=False 6.18s
+{'config': 'balanced', 'run': 1} T052 ok=True all=False 5.67s
+{'config': 'balanced', 'run': 2} T076 ok=True all=False 7.65s
+{'config': 'balanced', 'run': 2} T077 ok=True all=True 6.3s
+{'config': 'balanced', 'run': 2} T078 ok=True all=False 5.65s
+{'config': 'balanced', 'run': 2} T079 ok=True all=False 5.98s
+{'config': 'balanced', 'run': 2} T080 ok=True all=True 5.76s
+{'config': 'balanced', 'run': 2} T081 ok=True all=True 5.7s
+{'config': 'balanced', 'run': 2} T082 ok=True all=True 6.09s
+{'config': 'balanced', 'run': 2} T083 ok=True all=True 5.99s
+{'config': 'balanced', 'run': 2} T084 ok=True all=True 5.82s
+{'config': 'balanced', 'run': 2} T085 ok=True all=False 5.04s
+{'config': 'balanced', 'run': 2} T086 ok=True all=False 5.94s
+{'config': 'balanced', 'run': 2} T087 ok=True all=False 7.36s
+{'config': 'balanced', 'run': 2} T088 ok=True all=True 7.06s
+{'config': 'balanced', 'run': 2} T089 ok=True all=False 5.92s
+{'config': 'balanced', 'run': 2} T090 ok=True all=True 6.37s
+{'config': 'balanced', 'run': 2} T001 ok=True all=True 6.23s
+{'config': 'balanced', 'run': 2} T002 ok=True all=True 6.39s
+{'config': 'balanced', 'run': 2} T021 ok=True all=True 6.12s
+{'config': 'balanced', 'run': 2} T022 ok=True all=True 5.7s
+{'config': 'balanced', 'run': 2} T036 ok=True all=True 6.38s
+{'config': 'balanced', 'run': 2} T037 ok=True all=True 5.72s
+{'config': 'balanced', 'run': 2} T051 ok=True all=False 6.36s
+{'config': 'balanced', 'run': 2} T052 ok=True all=False 6.54s
+{'config': 'balanced', 'run': 3} T076 ok=True all=False 7.83s
+{'config': 'balanced', 'run': 3} T077 ok=True all=True 6.25s
+{'config': 'balanced', 'run': 3} T078 ok=True all=False 5.6s
+{'config': 'balanced', 'run': 3} T079 ok=True all=False 5.97s
+{'config': 'balanced', 'run': 3} T080 ok=True all=True 5.78s
+{'config': 'balanced', 'run': 3} T081 ok=True all=True 5.37s
+{'config': 'balanced', 'run': 3} T082 ok=True all=True 5.93s
+{'config': 'balanced', 'run': 3} T083 ok=True all=True 5.92s
+{'config': 'balanced', 'run': 3} T084 ok=True all=True 5.81s
+{'config': 'balanced', 'run': 3} T085 ok=True all=False 4.99s
+{'config': 'balanced', 'run': 3} T086 ok=True all=False 5.88s
+{'config': 'balanced', 'run': 3} T087 ok=True all=False 5.8s
+{'config': 'balanced', 'run': 3} T088 ok=True all=True 5.69s
+{'config': 'balanced', 'run': 3} T089 ok=True all=False 5.03s
+{'config': 'balanced', 'run': 3} T090 ok=True all=True 6.44s
+{'config': 'balanced', 'run': 3} T001 ok=True all=True 6.27s
+{'config': 'balanced', 'run': 3} T002 ok=True all=True 5.98s
+{'config': 'balanced', 'run': 3} T021 ok=True all=True 6.13s
+{'config': 'balanced', 'run': 3} T022 ok=True all=True 5.6s
+{'config': 'balanced', 'run': 3} T036 ok=True all=True 6.44s
+{'config': 'balanced', 'run': 3} T037 ok=True all=True 5.6s
+{'config': 'balanced', 'run': 3} T051 ok=True all=False 6.62s
+{'config': 'balanced', 'run': 3} T052 ok=True all=False 6.0s
+{'config': 'creative', 'run': 1} T076 ok=True all=False 7.95s
+{'config': 'creative', 'run': 1} T077 ok=True all=True 6.34s
+{'config': 'creative', 'run': 1} T078 ok=True all=False 5.66s
+{'config': 'creative', 'run': 1} T079 ok=True all=False 5.93s
+{'config': 'creative', 'run': 1} T080 ok=True all=True 5.75s
+{'config': 'creative', 'run': 1} T081 ok=True all=True 5.48s
+{'config': 'creative', 'run': 1} T082 ok=True all=True 5.97s
+{'config': 'creative', 'run': 1} T083 ok=True all=True 5.89s
+{'config': 'creative', 'run': 1} T084 ok=True all=False 5.66s
+{'config': 'creative', 'run': 1} T085 ok=True all=False 5.29s
+{'config': 'creative', 'run': 1} T086 ok=True all=False 6.35s
+{'config': 'creative', 'run': 1} T087 ok=True all=False 5.82s
+{'config': 'creative', 'run': 1} T088 ok=True all=True 5.91s
+{'config': 'creative', 'run': 1} T089 ok=True all=False 4.54s
+{'config': 'creative', 'run': 1} T090 ok=True all=True 5.95s
+{'config': 'creative', 'run': 1} T001 ok=True all=True 5.99s
+{'config': 'creative', 'run': 1} T002 ok=True all=True 6.09s
+{'config': 'creative', 'run': 1} T021 ok=True all=True 6.21s
+{'config': 'creative', 'run': 1} T022 ok=True all=True 6.12s
+{'config': 'creative', 'run': 1} T036 ok=True all=True 6.74s
+{'config': 'creative', 'run': 1} T037 ok=True all=True 5.51s
+{'config': 'creative', 'run': 1} T051 ok=True all=False 6.29s
+{'config': 'creative', 'run': 1} T052 ok=True all=False 5.68s
+{'config': 'creative', 'run': 2} T076 ok=True all=False 8.16s
+{'config': 'creative', 'run': 2} T077 ok=True all=True 6.31s
+{'config': 'creative', 'run': 2} T078 ok=True all=False 5.68s
+{'config': 'creative', 'run': 2} T079 ok=True all=False 5.93s
+{'config': 'creative', 'run': 2} T080 ok=True all=True 5.71s
+{'config': 'creative', 'run': 2} T081 ok=True all=True 5.51s
+{'config': 'creative', 'run': 2} T082 ok=True all=True 5.99s
+{'config': 'creative', 'run': 2} T083 ok=True all=True 5.88s
+{'config': 'creative', 'run': 2} T084 ok=True all=True 5.99s
+{'config': 'creative', 'run': 2} T085 ok=True all=False 5.04s
+{'config': 'creative', 'run': 2} T086 ok=True all=False 6.0s
+{'config': 'creative', 'run': 2} T087 ok=True all=False 5.8s
+{'config': 'creative', 'run': 2} T088 ok=True all=True 5.7s
+{'config': 'creative', 'run': 2} T089 ok=True all=False 4.57s
+{'config': 'creative', 'run': 2} T090 ok=True all=True 5.99s
+{'config': 'creative', 'run': 2} T001 ok=True all=True 6.16s
+{'config': 'creative', 'run': 2} T002 ok=True all=True 6.44s
+{'config': 'creative', 'run': 2} T021 ok=True all=True 6.31s
+{'config': 'creative', 'run': 2} T022 ok=True all=True 5.57s
+{'config': 'creative', 'run': 2} T036 ok=True all=True 6.43s
+{'config': 'creative', 'run': 2} T037 ok=True all=True 5.75s
+{'config': 'creative', 'run': 2} T051 ok=True all=False 6.37s
+{'config': 'creative', 'run': 2} T052 ok=True all=False 5.83s
+{'config': 'creative', 'run': 3} T076 ok=True all=False 7.87s
+{'config': 'creative', 'run': 3} T077 ok=True all=True 6.38s
+{'config': 'creative', 'run': 3} T078 ok=True all=False 6.08s
+{'config': 'creative', 'run': 3} T079 ok=True all=False 6.14s
+{'config': 'creative', 'run': 3} T080 ok=True all=True 5.7s
+{'config': 'creative', 'run': 3} T081 ok=True all=True 5.43s
+{'config': 'creative', 'run': 3} T082 ok=True all=True 6.09s
+{'config': 'creative', 'run': 3} T083 ok=True all=True 6.03s
+{'config': 'creative', 'run': 3} T084 ok=True all=True 5.91s
+{'config': 'creative', 'run': 3} T085 ok=True all=False 5.38s
+{'config': 'creative', 'run': 3} T086 ok=True all=False 6.32s
+{'config': 'creative', 'run': 3} T087 ok=True all=False 5.95s
+{'config': 'creative', 'run': 3} T088 ok=True all=True 5.72s
+{'config': 'creative', 'run': 3} T089 ok=True all=False 4.57s
+{'config': 'creative', 'run': 3} T090 ok=True all=True 6.09s
+{'config': 'creative', 'run': 3} T001 ok=True all=True 6.12s
+{'config': 'creative', 'run': 3} T002 ok=True all=True 6.68s
+{'config': 'creative', 'run': 3} T021 ok=True all=True 6.1s
+{'config': 'creative', 'run': 3} T022 ok=True all=True 5.56s
+{'config': 'creative', 'run': 3} T036 ok=True all=True 6.28s
+{'config': 'creative', 'run': 3} T037 ok=True all=True 5.68s
+{'config': 'creative', 'run': 3} T051 ok=True all=False 6.44s
+{'config': 'creative', 'run': 3} T052 ok=True all=False 5.58s
+{
+  "deterministic": {
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "top_k": 20,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 5.94,
+      "median": 5.93,
+      "p90": 6.31,
+      "max": 7.81
+    },
+    "accuracy_per_run": [
+      0.609,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.0,
+    "identical_outputs_across_runs": 1
+  },
+  "balanced": {
+    "temperature": 0.6,
+    "top_p": 0.9,
+    "top_k": 40,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 6.1,
+      "median": 5.98,
+      "p90": 6.71,
+      "max": 7.83
+    },
+    "accuracy_per_run": [
+      0.609,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.0,
+    "identical_outputs_across_runs": 0.783
+  },
+  "creative": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 100,
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.638,
+      "date": 1,
+      "all": 0.594
+    },
+    "latency_s": {
+      "mean": 5.98,
+      "median": 5.95,
+      "p90": 6.43,
+      "max": 8.16
+    },
+    "accuracy_per_run": [
+      0.565,
+      0.609,
+      0.609
+    ],
+    "accuracy_std": 0.02,
+    "identical_outputs_across_runs": 0.696
+  }
+}
+
+e1 terminado en 20.8 min

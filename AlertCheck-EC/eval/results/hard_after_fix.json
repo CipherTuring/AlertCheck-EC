@@ -1,0 +1,228 @@
+[
+ {
+  "id": "T076",
+  "expected": "Confirmed",
+  "verdict": "Confirmed",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Dario Zambrano\", \"age\": 16, \"age_group\": \"adolescente\", \"sex\": \"hombre\", \"province\": \"Guayas\", \"city\": \"Guayaquil\", \"date_missing\": \"2026-08-05\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Confirmed\", \"reason\": \"coinciden: date_missing, province, age_group\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje coincide con el aviso oficial AC-0005 y es válido. Puedes compartirlo para ayudar a la búsqueda de Dario Jhon Zambrano Alvarado."
+ },
+ {
+  "id": "T077",
+  "expected": "Confirmed",
+  "verdict": "Confirmed",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"TOAPANTA CASTRO MANUEL JORGE\", \"age\": 35, \"age_group\": \"adulto\", \"sex\": \"hombre\", \"province\": \"Azuay\", \"city\": \"Ponce Enríquez\", \"date_missing\": \"2026-09-19\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Confirmed\", \"reason\": \"coinciden: date_missing, province, age_group\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje coincide con el aviso oficial AC-0042 y sigue en búsqueda. Puedes compartirlo para ayudar a encontrarlo."
+ },
+ {
+  "id": "T078",
+  "expected": "Confirmed",
+  "verdict": "Confirmed",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Don David Bravo\", \"age\": 79, \"age_group\": \"adulto mayor\", \"sex\": \"hombre\", \"province\": null, \"city\": \"Sangolquí\", \"date_missing\": \"2026-07-21\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.846}",
+   "[verify] {\"verdict\": \"Confirmed\", \"reason\": \"coinciden: date_missing, age_group\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje coincide con el aviso oficial AC-0048 sobre David Sebastián Bravo Villacís. Puedes compartirlo para ayudar a encontrarlo."
+ },
+ {
+  "id": "T079",
+  "expected": "Confirmed",
+  "verdict": "Confirmed",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Joel Ochoa Herera\", \"age\": 17, \"age_group\": \"adolescente\", \"sex\": \"hombre\", \"province\": \"Los Ríos\", \"city\": \"Quevedo\", \"date_missing\": \"2026-05-04\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.81}",
+   "[verify] {\"verdict\": \"Confirmed\", \"reason\": \"coinciden: date_missing, province, age_group\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje coincide con el aviso oficial AC-0012. Puedes compartirlo para ayudar a encontrar a Joel Javier Ochoa Herrera."
+ },
+ {
+  "id": "T080",
+  "expected": "Altered",
+  "verdict": "Altered",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"María Lucía Andrade\", \"age\": 15, \"age_group\": \"adolescente\", \"sex\": null, \"province\": \"El Oro\", \"city\": \"Machala\", \"date_missing\": \"2026-09-08\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.3}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Altered\", \"reason\": \"provincia: el mensaje dice El Oro, el aviso oficial dice Azuay\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje dice que María Lucía Andrade desapareció en El Oro, mientras que el aviso oficial indica que ocurrió en Azuay. Comparte solo el aviso oficial para evitar confusiones."
+ },
+ {
+  "id": "T081",
+  "expected": "Altered",
+  "verdict": "Altered",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Darío Jhon Zambrano\", \"age\": 9, \"age_group\": \"niño\", \"sex\": \"hombre\", \"province\": \"Guayas\", \"city\": \"Guayaquil\", \"date_missing\": \"2026-08-05\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Altered\", \"reason\": \"grupo de edad: el mensaje dice 9 años, el aviso oficial dice 16 años (adolescente)\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje dice que Darío Jhon Zambrano es de 9 años, mientras que el aviso oficial indica que es un adolescente de 16 años. Comparte solo el aviso oficial para no confundir la búsqueda."
+ },
+ {
+  "id": "T082",
+  "expected": "Altered",
+  "verdict": "Altered",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Manuel Toapanta Castro\", \"age\": 35, \"age_group\": \"adulto\", \"sex\": \"hombre\", \"province\": \"Azuay\", \"city\": \"Camilo Ponce Enríquez\", \"date_missing\": \"2026-08-02\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Altered\", \"reason\": \"fecha de desaparición: el mensaje dice 2026-08-02, el aviso oficial dice 2026-09-19\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje dice que Manuel Toapanta Castro desapareció el 2 de agosto de 2026, mientras que el aviso oficial indica que desapareció el 19 de septiembre de 2026. Comparte solo el aviso oficial para no confundir la búsqueda."
+ },
+ {
+  "id": "T083",
+  "expected": "Altered",
+  "verdict": "Altered",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"David Sebastián Bravo\", \"age\": 49, \"age_group\": \"adulto\", \"sex\": \"hombre\", \"province\": \"Pichincha\", \"city\": \"Rumiñahui\", \"date_missing\": \"2026-07-21\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Altered\", \"reason\": \"grupo de edad: el mensaje dice 49 años, el aviso oficial dice 79 años (adulto mayor)\"}",
+   "[explain] {}"
+  ],
+  "answer": "El mensaje dice que David Sebastián Bravo es de 49 años, mientras que el aviso oficial indica que es adulto mayor de 79 años. Comparte solo el aviso oficial para no confundir la búsqueda."
+ },
+ {
+  "id": "T084",
+  "expected": "Outdated",
+  "verdict": "Outdated",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Carmen Torres Mendoza\", \"age\": 14, \"age_group\": \"adolescente\", \"sex\": \"mujer\", \"province\": \"Guayas\", \"city\": \"Guayaquil\", \"date_missing\": \"2026-06-17\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Outdated\", \"reason\": \"la persona fue localizada el 2026-06-26\"}",
+   "[explain] {}"
+  ],
+  "answer": "Según el aviso oficial AC-0016, Carmen Camila Torres Mendoza fue localizada el 26 de junio de 2026. Por favor, no sigas compartiendo este mensaje."
+ },
+ {
+  "id": "T085",
+  "expected": "Outdated",
+  "verdict": "Outdated",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Lucia Aguirre\", \"age\": 14, \"age_group\": \"adolescente\", \"sex\": \"mujer\", \"province\": \"Pichincha\", \"city\": \"Quito\", \"date_missing\": \"2026-09-21\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.333}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Outdated\", \"reason\": \"la persona fue localizada el 2026-09-29\"}",
+   "[explain] {}"
+  ],
+  "answer": "Según el aviso oficial AC-0050, Lucía Emilia Aguirre fue localizada el 29 de septiembre de 2026. Por favor, no sigas compartiendo este mensaje."
+ },
+ {
+  "id": "T086",
+  "expected": "Outdated",
+  "verdict": "Outdated",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Jessica Paredes Chávez\", \"age\": 83, \"age_group\": \"adulto mayor\", \"sex\": \"mujer\", \"province\": \"Pichincha\", \"city\": \"Norte de Quito\", \"date_missing\": \"2026-06-20\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Outdated\", \"reason\": \"la persona fue localizada el 2026-06-20\"}",
+   "[explain] {}"
+  ],
+  "answer": "La persona de Jessica Sofía Paredes Chávez, de 83 años, fue localizada el 20 de junio de 2026. No compartas este mensaje más."
+ },
+ {
+  "id": "T087",
+  "expected": "Outdated",
+  "verdict": "Outdated",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Javier Ponce Jaramillo\", \"age\": 32, \"age_group\": \"adulto\", \"sex\": \"hombre\", \"province\": \"Pichincha\", \"city\": \"Puerto Quito\", \"date_missing\": \"2026-01-18\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 1.0}",
+   "[verify] {\"verdict\": \"Outdated\", \"reason\": \"la persona fue localizada el 2026-02-14\"}",
+   "[explain] {}"
+  ],
+  "answer": "Según el aviso oficial AC-0066, Javier Ricardo Ponce Jaramillo fue localizado el 14 de febrero de 2026. Por favor, no sigas compartiendo este mensaje."
+ },
+ {
+  "id": "T088",
+  "expected": "Not found",
+  "verdict": "Not found",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Darío Zambrano Loor\", \"age\": 30, \"age_group\": \"adulto\", \"sex\": \"hombre\", \"province\": \"Manabí\", \"city\": \"Manta\", \"date_missing\": \"2026-03-03\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.848}",
+   "[verify] {\"verdict\": \"Not found\", \"reason\": \"el nombre se parece a un aviso, pero ningún otro dato coincide: probablemente es otra persona\"}",
+   "[explain] {}"
+  ],
+  "answer": "No encontré ningún aviso oficial que respalde este mensaje. Es probable que se refiera a otra persona. No lo compartas hasta confirmarlo con las autoridades."
+ },
+ {
+  "id": "T089",
+  "expected": "Not found",
+  "verdict": "Not found",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Valentina\", \"age\": 7, \"age_group\": \"niño\", \"sex\": \"mujer\", \"province\": \"Azuay\", \"city\": \"Cuenca\", \"date_missing\": null}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.257}",
+   "[verify] {\"verdict\": \"Not found\", \"reason\": \"no hay un aviso oficial que coincida\"}",
+   "[explain] {}"
+  ],
+  "answer": "No encontré ningún aviso oficial sobre Valentina que respalde este mensaje. No lo compartas hasta confirmarlo con las autoridades."
+ },
+ {
+  "id": "T090",
+  "expected": "Not found",
+  "verdict": "Not found",
+  "trace": [
+   "[router] {\"intent\": \"verify_alert\"}",
+   "[extract] {\"fields\": {\"full_name\": \"Nicole Stefanía Burbano\", \"age\": 19, \"age_group\": \"adulto\", \"sex\": \"mujer\", \"province\": \"Imbabura\", \"city\": \"Ibarra\", \"date_missing\": \"2026-10-12\"}}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.0}",
+   "[search] {}",
+   "[check] {\"match_score\": 0.318}",
+   "[verify] {\"verdict\": \"Not found\", \"reason\": \"no hay un aviso oficial que coincida\"}",
+   "[explain] {}"
+  ],
+  "answer": "No encontré ningún aviso oficial sobre Nicole Stefanía Burbano que respalde este mensaje. No lo compartas hasta confirmarlo con las autoridades."
+ }
+]

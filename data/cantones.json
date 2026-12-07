@@ -1,0 +1,238 @@
+{
+  "Azuay": [
+    "Camilo Ponce Enríquez",
+    "Chordeleg",
+    "Cuenca",
+    "Girón",
+    "Gualaceo",
+    "Nabón",
+    "Oña",
+    "Paute",
+    "Santa Isabel",
+    "Sígsig"
+  ],
+  "Bolívar": [
+    "Caluma",
+    "Chillanes",
+    "Chimbo",
+    "Echeandía",
+    "Guaranda",
+    "Las Naves",
+    "San Miguel"
+  ],
+  "Carchi": [
+    "Bolívar",
+    "Espejo",
+    "Mira",
+    "Montúfar",
+    "San Pedro de Huaca",
+    "Tulcán"
+  ],
+  "Cañar": [
+    "Azogues",
+    "Biblián",
+    "Cañar",
+    "El Tambo",
+    "La Troncal"
+  ],
+  "Chimborazo": [
+    "Alausí",
+    "Chambo",
+    "Chunchi",
+    "Colta",
+    "Cumandá",
+    "Guamote",
+    "Guano",
+    "Pallatanga",
+    "Penipe",
+    "Riobamba"
+  ],
+  "Cotopaxi": [
+    "La Maná",
+    "Latacunga",
+    "Pangua",
+    "Pujilí",
+    "Salcedo",
+    "Saquisilí",
+    "Sigchos"
+  ],
+  "El Oro": [
+    "Arenillas",
+    "Atahualpa",
+    "Balsas",
+    "El Guabo",
+    "Huaquillas",
+    "Machala",
+    "Marcabelí",
+    "Pasaje",
+    "Piñas",
+    "Portovelo",
+    "Santa Rosa",
+    "Zaruma"
+  ],
+  "Esmeraldas": [
+    "Atacames",
+    "Eloy Alfaro",
+    "Esmeraldas",
+    "Muisne",
+    "Quinindé",
+    "Rioverde",
+    "San Lorenzo"
+  ],
+  "Galápagos": [
+    "Santa Cruz"
+  ],
+  "Guayas": [
+    "Alfredo Baquerizo Moreno (juján)",
+    "Balao",
+    "Balzar",
+    "Colimes",
+    "Coronel Marcelino Maridueña",
+    "Daule",
+    "Durán",
+    "El Empalme",
+    "El Triunfo",
+    "General Antonio Elizalde",
+    "Guayaquil",
+    "Milagro",
+    "Naranjal",
+    "Naranjito",
+    "Nobol",
+    "Pedro Carbo",
+    "Playas",
+    "Salitre",
+    "Samborondón",
+    "San Jacinto de Yaguachi",
+    "Santa Lucía",
+    "Simón Bolívar"
+  ],
+  "Imbabura": [
+    "Antonio Ante",
+    "Cotacachi",
+    "Ibarra",
+    "Otavalo",
+    "Pimampiro",
+    "San Miguel de Urcuquí"
+  ],
+  "Loja": [
+    "Calvas",
+    "Catamayo",
+    "Gonzanamá",
+    "Loja",
+    "Macará",
+    "Paltas",
+    "Pindal",
+    "Saraguro"
+  ],
+  "Los Ríos": [
+    "Baba",
+    "Babahoyo",
+    "Buena Fe",
+    "Mocache",
+    "Montalvo",
+    "Palenque",
+    "Puebloviejo",
+    "Quevedo",
+    "Quinsaloma",
+    "Urdaneta",
+    "Valencia",
+    "Ventanas",
+    "Vinces"
+  ],
+  "Manabí": [
+    "24 de Mayo",
+    "Bolívar",
+    "Chone",
+    "El Carmen",
+    "Flavio Alfaro",
+    "Jama",
+    "Jaramijó",
+    "Jipijapa",
+    "Junín",
+    "Manta",
+    "Montecristi",
+    "Paján",
+    "Pedernales",
+    "Pichincha",
+    "Portoviejo",
+    "Puerto López",
+    "Rocafuerte",
+    "San Vicente",
+    "Santa Ana",
+    "Sucre",
+    "Tosagua"
+  ],
+  "Morona Santiago": [
+    "Gualaquiza",
+    "Huamboya",
+    "Limón Indanza",
+    "Logroño",
+    "Morona",
+    "Palora",
+    "Santiago",
+    "Sucúa",
+    "Taisha",
+    "Tiwintza"
+  ],
+  "Napo": [
+    "Archidona",
+    "Carlos Julio Arosemena Tola",
+    "El Chaco",
+    "Quijos",
+    "Tena"
+  ],
+  "Orellana": [
+    "Aguarico",
+    "Francisco de Orellana",
+    "La Joya de los Sachas",
+    "Loreto"
+  ],
+  "Pastaza": [
+    "Arajuno",
+    "Mera",
+    "Pastaza"
+  ],
+  "Pichincha": [
+    "Cayambe",
+    "Mejía",
+    "Pedro Moncayo",
+    "Pedro Vicente Maldonado",
+    "Puerto Quito",
+    "Quito",
+    "Rumiñahui",
+    "San Miguel de los Bancos"
+  ],
+  "Santa Elena": [
+    "La Libertad",
+    "Salinas",
+    "Santa Elena"
+  ],
+  "Santo Domingo de los Tsáchilas": [
+    "La Concordia",
+    "Santo Domingo"
+  ],
+  "Sucumbíos": [
+    "Cascales",
+    "Gonzalo Pizarro",
+    "Lago Agrio",
+    "Shushufindi"
+  ],
+  "Tungurahua": [
+    "Ambato",
+    "Baños de Agua Santa",
+    "Cevallos",
+    "Patate",
+    "Quero",
+    "San Pedro de Pelileo",
+    "Santiago de Píllaro"
+  ],
+  "Zamora Chinchipe": [
+    "Centinela del Cóndor",
+    "El Pangui",
+    "Nangaritza",
+    "Palanda",
+    "Paquisha",
+    "Yantzaza",
+    "Zamora"
+  ]
+}

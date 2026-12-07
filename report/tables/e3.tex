@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & Macro-F1 & Macro-F1 (hard) & Accuracy & False Confirmed & LLM calls & Latency median (s) \\
+\midrule
+LLM only & 0.16 & 0.12 & 0.27 & 0.69 & 1.00 & 6.79 \\
+Simple chain & 0.73 & 0.68 & 0.73 & 0.00 & 1.00 & 10.07 \\
+Agent, no retry & 0.82 & 0.74 & 0.84 & 0.00 & 2.01 & 19.38 \\
+LangGraph agent & 0.99 & 0.94 & 0.99 & 0.00 & 2.01 & 19.38 \\
+\bottomrule
+\end{tabular}

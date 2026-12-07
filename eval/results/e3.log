@@ -1,0 +1,260 @@
+T001 exp=Confirmed baseline=Altered   simple=Confirmed
+T002 exp=Confirmed baseline=Outdated  simple=Confirmed
+T003 exp=Confirmed baseline=Outdated  simple=Confirmed
+T004 exp=Confirmed baseline=Confirmed simple=Confirmed
+T005 exp=Confirmed baseline=Altered   simple=Confirmed
+T006 exp=Confirmed baseline=Confirmed simple=Confirmed
+T007 exp=Confirmed baseline=Confirmed simple=Not found
+T008 exp=Confirmed baseline=Confirmed simple=Confirmed
+T009 exp=Confirmed baseline=Confirmed simple=Confirmed
+T010 exp=Confirmed baseline=Altered   simple=Confirmed
+T011 exp=Confirmed baseline=Confirmed simple=Confirmed
+T012 exp=Confirmed baseline=Altered   simple=Confirmed
+T013 exp=Confirmed baseline=Altered   simple=Not found
+T014 exp=Confirmed baseline=Confirmed simple=Confirmed
+T015 exp=Confirmed baseline=Confirmed simple=Confirmed
+T016 exp=Confirmed baseline=Altered   simple=Confirmed
+T017 exp=Confirmed baseline=Altered   simple=Confirmed
+T018 exp=Confirmed baseline=Confirmed simple=Confirmed
+T019 exp=Confirmed baseline=Confirmed simple=Not found
+T020 exp=Confirmed baseline=Confirmed simple=Confirmed
+T021 exp=Altered   baseline=Confirmed simple=Not found
+T022 exp=Altered   baseline=Confirmed simple=Not found
+T023 exp=Altered   baseline=Altered   simple=Altered
+T024 exp=Altered   baseline=Confirmed simple=Altered
+T025 exp=Altered   baseline=Altered   simple=Not found
+T026 exp=Altered   baseline=Altered   simple=Altered
+T027 exp=Altered   baseline=Confirmed simple=Not found
+T028 exp=Altered   baseline=Outdated  simple=Not found
+T029 exp=Altered   baseline=Altered   simple=Altered
+T030 exp=Altered   baseline=Confirmed simple=Not found
+T031 exp=Altered   baseline=Confirmed simple=Not found
+T032 exp=Altered   baseline=Confirmed simple=Altered
+T033 exp=Altered   baseline=Confirmed simple=Altered
+T034 exp=Altered   baseline=Confirmed simple=Not found
+T035 exp=Altered   baseline=Altered   simple=Altered
+T036 exp=Outdated  baseline=Altered   simple=Outdated
+T037 exp=Outdated  baseline=Altered   simple=Outdated
+T038 exp=Outdated  baseline=Confirmed simple=Outdated
+T039 exp=Outdated  baseline=Confirmed simple=Outdated
+T040 exp=Outdated  baseline=Confirmed simple=Outdated
+T041 exp=Outdated  baseline=Altered   simple=Not found
+T042 exp=Outdated  baseline=Confirmed simple=Outdated
+T043 exp=Outdated  baseline=Confirmed simple=Outdated
+T044 exp=Outdated  baseline=Altered   simple=Not found
+T045 exp=Outdated  baseline=Altered   simple=Not found
+T046 exp=Outdated  baseline=Confirmed simple=Outdated
+T047 exp=Outdated  baseline=Confirmed simple=Not found
+T048 exp=Outdated  baseline=Confirmed simple=Outdated
+T049 exp=Outdated  baseline=Confirmed simple=Outdated
+T050 exp=Outdated  baseline=Confirmed simple=Outdated
+T051 exp=Not found baseline=Altered   simple=Not found
+T052 exp=Not found baseline=Confirmed simple=Not found
+T053 exp=Not found baseline=Altered   simple=Not found
+T054 exp=Not found baseline=Confirmed simple=Not found
+T055 exp=Not found baseline=Confirmed simple=Not found
+T056 exp=Not found baseline=Confirmed simple=Not found
+T057 exp=Not found baseline=Confirmed simple=Not found
+T058 exp=Not found baseline=Confirmed simple=Not found
+T059 exp=Not found baseline=Confirmed simple=Not found
+T060 exp=Not found baseline=Confirmed simple=Not found
+T076 exp=Confirmed baseline=Confirmed simple=Confirmed
+T077 exp=Confirmed baseline=Confirmed simple=Confirmed
+T078 exp=Confirmed baseline=Confirmed simple=Not found
+T079 exp=Confirmed baseline=Confirmed simple=Not found
+T080 exp=Altered   baseline=Confirmed simple=Not found
+T081 exp=Altered   baseline=Confirmed simple=Altered
+T082 exp=Altered   baseline=Confirmed simple=Not found
+T083 exp=Altered   baseline=Confirmed simple=Altered
+T084 exp=Outdated  baseline=Altered   simple=Outdated
+T085 exp=Outdated  baseline=Confirmed simple=Outdated
+T086 exp=Outdated  baseline=Confirmed simple=Outdated
+T087 exp=Outdated  baseline=Confirmed simple=Not found
+T088 exp=Not found baseline=Altered   simple=Not found
+T089 exp=Not found baseline=Confirmed simple=Not found
+T090 exp=Not found baseline=Altered   simple=Not found
+{
+  "baseline_llm": {
+    "macro_f1": 0.162,
+    "accuracy": 0.267,
+    "false_confirmed_rate": 0.686,
+    "f1_per_class": {
+      "Confirmed": 0.405,
+      "Altered": 0.244,
+      "Outdated": 0.0,
+      "Not found": 0.0
+    },
+    "confusion": {
+      "Confirmed": {
+        "Confirmed": 15,
+        "Altered": 7,
+        "Outdated": 2,
+        "Not found": 0
+      },
+      "Altered": {
+        "Confirmed": 13,
+        "Altered": 5,
+        "Outdated": 1,
+        "Not found": 0
+      },
+      "Outdated": {
+        "Confirmed": 13,
+        "Altered": 6,
+        "Outdated": 0,
+        "Not found": 0
+      },
+      "Not found": {
+        "Confirmed": 9,
+        "Altered": 4,
+        "Outdated": 0,
+        "Not found": 0
+      }
+    },
+    "macro_f1_hard": 0.125,
+    "llm_calls_mean": 1,
+    "latency_s": {
+      "mean": 6.56,
+      "median": 6.79,
+      "p90": 7.43,
+      "max": 9.61
+    }
+  },
+  "simple_chain": {
+    "macro_f1": 0.735,
+    "accuracy": 0.733,
+    "false_confirmed_rate": 0.0,
+    "f1_per_class": {
+      "Confirmed": 0.884,
+      "Altered": 0.643,
+      "Outdated": 0.848,
+      "Not found": 0.565
+    },
+    "confusion": {
+      "Confirmed": {
+        "Confirmed": 19,
+        "Altered": 0,
+        "Outdated": 0,
+        "Not found": 5
+      },
+      "Altered": {
+        "Confirmed": 0,
+        "Altered": 9,
+        "Outdated": 0,
+        "Not found": 10
+      },
+      "Outdated": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 14,
+        "Not found": 5
+      },
+      "Not found": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 0,
+        "Not found": 13
+      }
+    },
+    "macro_f1_hard": 0.684,
+    "llm_calls_mean": 1,
+    "latency_s": {
+      "mean": 10.07,
+      "median": 10.07,
+      "p90": 11.03,
+      "max": 13.71
+    }
+  },
+  "agent_no_retry": {
+    "macro_f1": 0.82,
+    "accuracy": 0.84,
+    "false_confirmed_rate": 0.0,
+    "f1_per_class": {
+      "Confirmed": 0.979,
+      "Altered": 0.643,
+      "Outdated": 0.973,
+      "Not found": 0.684
+    },
+    "confusion": {
+      "Confirmed": {
+        "Confirmed": 23,
+        "Altered": 0,
+        "Outdated": 0,
+        "Not found": 1
+      },
+      "Altered": {
+        "Confirmed": 0,
+        "Altered": 9,
+        "Outdated": 0,
+        "Not found": 10
+      },
+      "Outdated": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 18,
+        "Not found": 1
+      },
+      "Not found": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 0,
+        "Not found": 13
+      }
+    },
+    "macro_f1_hard": 0.745,
+    "llm_calls_mean": 2.01,
+    "latency_s": {
+      "mean": 20.0,
+      "median": 19.38,
+      "p90": 23.32,
+      "max": 30.76
+    }
+  },
+  "langgraph_agent": {
+    "macro_f1": 0.988,
+    "accuracy": 0.987,
+    "false_confirmed_rate": 0.0,
+    "f1_per_class": {
+      "Confirmed": 0.979,
+      "Altered": 0.974,
+      "Outdated": 1.0,
+      "Not found": 1.0
+    },
+    "confusion": {
+      "Confirmed": {
+        "Confirmed": 23,
+        "Altered": 1,
+        "Outdated": 0,
+        "Not found": 0
+      },
+      "Altered": {
+        "Confirmed": 0,
+        "Altered": 19,
+        "Outdated": 0,
+        "Not found": 0
+      },
+      "Outdated": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 19,
+        "Not found": 0
+      },
+      "Not found": {
+        "Confirmed": 0,
+        "Altered": 0,
+        "Outdated": 0,
+        "Not found": 13
+      }
+    },
+    "macro_f1_hard": 0.936,
+    "llm_calls_mean": 2.01,
+    "latency_s": {
+      "mean": 20.0,
+      "median": 19.38,
+      "p90": 23.32,
+      "max": 30.76
+    }
+  },
+  "note": "agent_no_retry reutiliza los campos extraídos por el agente en `main` y repite búsqueda+reglas con 1 intento en lugar de 3."
+}
+
+e3 terminado en 20.8 min

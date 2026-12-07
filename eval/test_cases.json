@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "T001",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "🚨URGENTE🚨 Se busca a Camila Lema Ponce de 16 años, desapareció el 15 de septiembre de 2026 en Machala - El Oro. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-09-30",
+    "notice_id": "AC-0006",
+    "expected_fields": {
+      "name": "Camila Lema Ponce",
+      "age": 16,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "El Oro",
+      "canton": "Machala",
+      "date_missing": "2026-09-15"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T002",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "‼️DESAPARECIDO/A‼️ Mishel Verónica Alvarado - Edad: 14 - Fecha: pasado 18 de agosto de 2026 - Lugar: Esmeraldas, provincia de Esmeraldas. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-09-09",
+    "notice_id": "AC-0072",
+    "expected_fields": {
+      "name": "Mishel Verónica Alvarado",
+      "age": 14,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Esmeraldas",
+      "canton": "Esmeraldas",
+      "date_missing": "2026-08-18"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T003",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "ALERTA: Fernando Bryan Alvarado Paredes de 25 años está desaparecid@ desde el 23 de mayo de 2026. Último lugar: Esmeraldas, provincia de Esmeraldas. Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-06-19",
+    "notice_id": "AC-0023",
+    "expected_fields": {
+      "name": "Fernando Bryan Alvarado Paredes",
+      "age": 25,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Esmeraldas",
+      "canton": "Esmeraldas",
+      "date_missing": "2026-05-23"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T004",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "Se solicita su colaboración para encontrar a Mateo Ricardo Sánchez (22 años). Desaparecido/a desde el pasado 5 de enero de 2026, El Guabo - El Oro. Por favor compartir en todos los grupos.",
+    "message_date": "2026-01-22",
+    "notice_id": "AC-0040",
+    "expected_fields": {
+      "name": "Mateo Ricardo Sánchez",
+      "age": 22,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "El Oro",
+      "canton": "El Guabo",
+      "date_missing": "2026-01-05"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T005",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "AYUDA!! Segundo Esteban Lema Herrera, 6 años, salió de su casa el 19 de enero de 2026 y no ha regresado. Fue vista por última vez en Guayaquil. Difundir 🙏🙏",
+    "message_date": "2026-07-22",
+    "notice_id": "AC-0030",
+    "expected_fields": {
+      "name": "Segundo Esteban Lema Herrera",
+      "age": 6,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-01-19"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T006",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "AYUDA!! JUAN MARCO TENORIO MORALES, 91 años, salió de su casa el 19/6/2026 y no ha regresado. Fue vista por última vez en Guayaquil. Difundir 🙏🙏",
+    "message_date": "2026-07-03",
+    "notice_id": "AC-0014",
+    "expected_fields": {
+      "name": "JUAN MARCO TENORIO MORALES",
+      "age": 91,
+      "age_group": "adulto mayor",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-06-19"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T007",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "🚨URGENTE🚨 Se busca a Edison Andrade de 25 años, desapareció el 25/4/2026 en Nobol. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-05-15",
+    "notice_id": "AC-0062",
+    "expected_fields": {
+      "name": "Edison Andrade",
+      "age": 25,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Nobol",
+      "date_missing": "2026-04-25"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T008",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "‼️DESAPARECIDO/A‼️ Joel Bravo - Edad: 45 - Fecha: 27 de agosto - Lugar: Guayaquil. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-09-03",
+    "notice_id": "AC-0043",
+    "expected_fields": {
+      "name": "Joel Bravo",
+      "age": 45,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-08-27"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T009",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "AYUDA!! Andrés Diego Pincay, 29 años, salió de su casa el 4/8/2026 y no ha regresado. Fue vista por última vez en Pastaza, provincia de Pastaza. Difundir 🙏🙏",
+    "message_date": "2026-09-02",
+    "notice_id": "AC-0010",
+    "expected_fields": {
+      "name": "Andrés Diego Pincay",
+      "age": 29,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Pastaza",
+      "canton": "Pastaza",
+      "date_missing": "2026-08-04"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T010",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "🚨URGENTE🚨 Se busca a GLORIA SÁNCHEZ LEMA de 46 años, desapareció el pasado 4 de agosto de 2026 en Machala (El Oro). Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-08-14",
+    "notice_id": "AC-0021",
+    "expected_fields": {
+      "name": "GLORIA SÁNCHEZ LEMA",
+      "age": 46,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "El Oro",
+      "canton": "Machala",
+      "date_missing": "2026-08-04"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T011",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "‼️DESAPARECIDO/A‼️ RICARDO WILSON ALVARADO - Edad: 50 - Fecha: 6 de agosto - Lugar: Durán - Guayas. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-08-14",
+    "notice_id": "AC-0079",
+    "expected_fields": {
+      "name": "RICARDO WILSON ALVARADO",
+      "age": 50,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Durán",
+      "date_missing": "2026-08-06"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T012",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "Hola grupo, me pasaron esto: buscan a Alexandra Zambrano Ortiz, tiene 13 años, se perdió el 2 de febrero de 2026 por Guayaquil. La familia está desesperada 😢 compartan",
+    "message_date": "2026-05-10",
+    "notice_id": "AC-0001",
+    "expected_fields": {
+      "name": "Alexandra Zambrano Ortiz",
+      "age": 13,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-02-02"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T013",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "🚨URGENTE🚨 Se busca a David Espinoza de 16 años, desapareció el pasado 7 de marzo de 2026 en El Guabo. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-03-22",
+    "notice_id": "AC-0056",
+    "expected_fields": {
+      "name": "David Espinoza",
+      "age": 16,
+      "age_group": "adolescente",
+      "sex": "hombre",
+      "province": "El Oro",
+      "canton": "El Guabo",
+      "date_missing": "2026-03-07"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T014",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "‼️DESAPARECIDO/A‼️ GABRIELA ANDREA CHÁVEZ VILLACÍS - Edad: 34 - Fecha: 22/5/2026 - Lugar: Santiago, provincia de Morona Santiago. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-06-02",
+    "notice_id": "AC-0029",
+    "expected_fields": {
+      "name": "GABRIELA ANDREA CHÁVEZ VILLACÍS",
+      "age": 34,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Morona Santiago",
+      "canton": "Santiago",
+      "date_missing": "2026-05-22"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T015",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "🚨URGENTE🚨 Se busca a Pamela Jessica Cedeño de 14 años, desapareció el 20/2/2026 en Guayaquil, provincia de Guayas. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-02-28",
+    "notice_id": "AC-0076",
+    "expected_fields": {
+      "name": "Pamela Jessica Cedeño",
+      "age": 14,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-02-20"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T016",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "AYUDA!! Pamela María Quispe, 16 años, salió de su casa el pasado 24 de septiembre de 2026 y no ha regresado. Fue vista por última vez en Quito (Pichincha). Difundir 🙏🙏",
+    "message_date": "2026-10-02",
+    "notice_id": "AC-0038",
+    "expected_fields": {
+      "name": "Pamela María Quispe",
+      "age": 16,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-09-24"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T017",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "Se solicita su colaboración para encontrar a Gloria Camila Guamán (2 años). Desaparecido/a desde el pasado 24 de abril de 2026, Pujilí, provincia de Cotopaxi. Por favor compartir en todos los grupos.",
+    "message_date": "2026-05-19",
+    "notice_id": "AC-0044",
+    "expected_fields": {
+      "name": "Gloria Camila Guamán",
+      "age": 2,
+      "age_group": "niño",
+      "sex": "mujer",
+      "province": "Cotopaxi",
+      "canton": "Pujilí",
+      "date_missing": "2026-04-24"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T018",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "‼️DESAPARECIDO/A‼️ Gabriela Emilia Benítez Salazar - Edad: 15 - Fecha: pasado 9 de junio de 2026 - Lugar: Guayaquil - Guayas. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-06-26",
+    "notice_id": "AC-0063",
+    "expected_fields": {
+      "name": "Gabriela Emilia Benítez Salazar",
+      "age": 15,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-06-09"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T019",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "ALERTA: ELENA ROSA MACÍAS BRAVO de 14 años está desaparecid@ desde el 13 de febrero. Último lugar: San Jacinto de Yaguachi. Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-03-01",
+    "notice_id": "AC-0054",
+    "expected_fields": {
+      "name": "ELENA ROSA MACÍAS BRAVO",
+      "age": 14,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "San Jacinto de Yaguachi",
+      "date_missing": "2026-02-13"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T020",
+    "route": "verify_alert",
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "message": "Hola grupo, me pasaron esto: buscan a Pablo Quispe Yánez, tiene 55 años, se perdió el 14 de mayo por Guayaquil (Guayas). La familia está desesperada 😢 compartan",
+    "message_date": "2026-05-22",
+    "notice_id": "AC-0047",
+    "expected_fields": {
+      "name": "Pablo Quispe Yánez",
+      "age": 55,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-05-14"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T021",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "ALERTA: Lucía Jessica Tenorio Ochoa de 15 años está desaparecid@ desde el 28 de mayo. Último lugar: Quito - Pichincha. Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-04-11",
+    "notice_id": "AC-0036",
+    "expected_fields": {
+      "name": "Lucía Jessica Tenorio Ochoa",
+      "age": 15,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-05-28"
+    },
+    "altered_field": "date_missing",
+    "difficulty": "template"
+  },
+  {
+    "id": "T022",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "Hola grupo, me pasaron esto: buscan a Luis Fernando Pincay, tiene 9 años, se perdió el 16 de septiembre por Vinces - Los Ríos. La familia está desesperada 😢 compartan",
+    "message_date": "2026-09-24",
+    "notice_id": "AC-0068",
+    "expected_fields": {
+      "name": "Luis Fernando Pincay",
+      "age": 9,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Los Ríos",
+      "canton": "Vinces",
+      "date_missing": "2026-09-16"
+    },
+    "altered_field": "province",
+    "difficulty": "template"
+  },
+  {
+    "id": "T023",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "ALERTA: Doménica Pincay Ortiz de 6 años está desaparecid@ desde el 30/9/2026. Último lugar: Manta, provincia de Manabí. Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-10-15",
+    "notice_id": "AC-0009",
+    "expected_fields": {
+      "name": "Doménica Pincay Ortiz",
+      "age": 6,
+      "age_group": "niño",
+      "sex": "mujer",
+      "province": "Manabí",
+      "canton": "Manta",
+      "date_missing": "2026-09-30"
+    },
+    "altered_field": "age_group",
+    "difficulty": "template"
+  },
+  {
+    "id": "T024",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "‼️DESAPARECIDO/A‼️ Joel Muñoz - Edad: 27 - Fecha: 28 de abril - Lugar: Pasaje, provincia de El Oro. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-05-25",
+    "notice_id": "AC-0053",
+    "expected_fields": {
+      "name": "Joel Muñoz",
+      "age": 27,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "El Oro",
+      "canton": "Pasaje",
+      "date_missing": "2026-04-28"
+    },
+    "altered_field": "date_missing",
+    "difficulty": "template"
+  },
+  {
+    "id": "T025",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "AYUDA!! Lucía Elena Villacís, 15 años, salió de su casa el 1 de agosto de 2026 y no ha regresado. Fue vista por última vez en Paltas, provincia de Loja. Difundir 🙏🙏",
+    "message_date": "2026-08-06",
+    "notice_id": "AC-0074",
+    "expected_fields": {
+      "name": "Lucía Elena Villacís",
+      "age": 15,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Loja",
+      "canton": "Paltas",
+      "date_missing": "2026-08-01"
+    },
+    "altered_field": "province",
+    "difficulty": "template"
+  },
+  {
+    "id": "T026",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "Hola grupo, me pasaron esto: buscan a SEBASTIÁN CEVALLOS, tiene 10 años, se perdió el 31 de enero de 2026 por Salinas (Santa Elena). La familia está desesperada 😢 compartan",
+    "message_date": "2026-02-21",
+    "notice_id": "AC-0025",
+    "expected_fields": {
+      "name": "SEBASTIÁN CEVALLOS",
+      "age": 10,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Santa Elena",
+      "canton": "Salinas",
+      "date_missing": "2026-01-31"
+    },
+    "altered_field": "age_group",
+    "difficulty": "template"
+  },
+  {
+    "id": "T027",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "‼️DESAPARECIDO/A‼️ Lucía Carmen Muñoz - Edad: 15 - Fecha: 24/6/2026 - Lugar: Samborondón (Guayas). Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-08-23",
+    "notice_id": "AC-0003",
+    "expected_fields": {
+      "name": "Lucía Carmen Muñoz",
+      "age": 15,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Samborondón",
+      "date_missing": "2026-06-24"
+    },
+    "altered_field": "date_missing",
+    "difficulty": "template"
+  },
+  {
+    "id": "T028",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "ALERTA: Kevin Castro Lema de 58 años está desaparecid@ desde el pasado 29 de agosto de 2026. Último lugar: Lago Agrio (Sucumbíos). Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-09-06",
+    "notice_id": "AC-0002",
+    "expected_fields": {
+      "name": "Kevin Castro Lema",
+      "age": 58,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Sucumbíos",
+      "canton": "Lago Agrio",
+      "date_missing": "2026-08-29"
+    },
+    "altered_field": "province",
+    "difficulty": "template"
+  },
+  {
+    "id": "T029",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "AYUDA!! Paola Macías, 5 años, salió de su casa el 1 de agosto de 2026 y no ha regresado. Fue vista por última vez en La Joya de los Sachas, provincia de Orellana. Difundir 🙏🙏",
+    "message_date": "2026-08-10",
+    "notice_id": "AC-0069",
+    "expected_fields": {
+      "name": "Paola Macías",
+      "age": 5,
+      "age_group": "niño",
+      "sex": "mujer",
+      "province": "Orellana",
+      "canton": "La Joya de los Sachas",
+      "date_missing": "2026-08-01"
+    },
+    "altered_field": "age_group",
+    "difficulty": "template"
+  },
+  {
+    "id": "T030",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "‼️DESAPARECIDO/A‼️ Darío Morales - Edad: 22 - Fecha: 22 de noviembre - Lugar: San Pedro de Huaca, provincia de Carchi. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-02-01",
+    "notice_id": "AC-0033",
+    "expected_fields": {
+      "name": "Darío Morales",
+      "age": 22,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Carchi",
+      "canton": "San Pedro de Huaca",
+      "date_missing": "2025-11-22"
+    },
+    "altered_field": "date_missing",
+    "difficulty": "template"
+  },
+  {
+    "id": "T031",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "ALERTA: CARMEN PAREDES GRANDA de 12 años está desaparecid@ desde el 20/6/2026. Último lugar: Cascales (Sucumbíos). Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-07-11",
+    "notice_id": "AC-0058",
+    "expected_fields": {
+      "name": "CARMEN PAREDES GRANDA",
+      "age": 12,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Sucumbíos",
+      "canton": "Cascales",
+      "date_missing": "2026-06-20"
+    },
+    "altered_field": "province",
+    "difficulty": "template"
+  },
+  {
+    "id": "T032",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "AYUDA!! Luis Lema Vera, 3 años, salió de su casa el 18 de julio y no ha regresado. Fue vista por última vez en Tulcán - Carchi. Difundir 🙏🙏",
+    "message_date": "2026-07-28",
+    "notice_id": "AC-0073",
+    "expected_fields": {
+      "name": "Luis Lema Vera",
+      "age": 3,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Carchi",
+      "canton": "Tulcán",
+      "date_missing": "2026-07-18"
+    },
+    "altered_field": "age_group",
+    "difficulty": "template"
+  },
+  {
+    "id": "T033",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "‼️DESAPARECIDO/A‼️ Manuel Lema Chicaiza - Edad: 49 - Fecha: 2/4/2026 - Lugar: Esmeraldas, provincia de Esmeraldas. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-03-25",
+    "notice_id": "AC-0045",
+    "expected_fields": {
+      "name": "Manuel Lema Chicaiza",
+      "age": 49,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Esmeraldas",
+      "canton": "Esmeraldas",
+      "date_missing": "2026-04-02"
+    },
+    "altered_field": "date_missing",
+    "difficulty": "template"
+  },
+  {
+    "id": "T034",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "‼️DESAPARECIDO/A‼️ Paola Mishel Granda - Edad: 18 - Fecha: 23/9/2026 - Lugar: Quero - Tungurahua. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-10-11",
+    "notice_id": "AC-0007",
+    "expected_fields": {
+      "name": "Paola Mishel Granda",
+      "age": 18,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Tungurahua",
+      "canton": "Quero",
+      "date_missing": "2026-09-23"
+    },
+    "altered_field": "province",
+    "difficulty": "template"
+  },
+  {
+    "id": "T035",
+    "route": "verify_alert",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "message": "Hola grupo, me pasaron esto: buscan a Miguel Muñoz Reyes, tiene 10 años, se perdió el 19 de septiembre de 2026 por Durán, provincia de Guayas. La familia está desesperada 😢 compartan",
+    "message_date": "2026-10-02",
+    "notice_id": "AC-0070",
+    "expected_fields": {
+      "name": "Miguel Muñoz Reyes",
+      "age": 10,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Durán",
+      "date_missing": "2026-09-19"
+    },
+    "altered_field": "age_group",
+    "difficulty": "template"
+  },
+  {
+    "id": "T036",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a VERÓNICA JARAMILLO LEMA, tiene 20 años, se perdió el 3 de septiembre de 2026 por Quito - Pichincha. La familia está desesperada 😢 compartan",
+    "message_date": "2026-09-14",
+    "notice_id": "AC-0013",
+    "expected_fields": {
+      "name": "VERÓNICA JARAMILLO LEMA",
+      "age": 20,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-09-03"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T037",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a María Herrera, tiene 3 años, se perdió el 15 de mayo de 2026 por Cascales (Sucumbíos). La familia está desesperada 😢 compartan",
+    "message_date": "2026-05-28",
+    "notice_id": "AC-0041",
+    "expected_fields": {
+      "name": "María Herrera",
+      "age": 3,
+      "age_group": "niño",
+      "sex": "mujer",
+      "province": "Sucumbíos",
+      "canton": "Cascales",
+      "date_missing": "2026-05-15"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T038",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a KEVIN MENDOZA PINCAY, tiene 66 años, se perdió el pasado 22 de agosto de 2026 por Guayaquil, provincia de Guayas. La familia está desesperada 😢 compartan",
+    "message_date": "2026-09-01",
+    "notice_id": "AC-0060",
+    "expected_fields": {
+      "name": "KEVIN MENDOZA PINCAY",
+      "age": 66,
+      "age_group": "adulto mayor",
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-08-22"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T039",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a Paola Verónica Salazar Ponce, tiene 2 años, se perdió el 21/8/2026 por Quito - Pichincha. La familia está desesperada 😢 compartan",
+    "message_date": "2026-09-29",
+    "notice_id": "AC-0064",
+    "expected_fields": {
+      "name": "Paola Verónica Salazar Ponce",
+      "age": 2,
+      "age_group": "niño",
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-08-21"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T040",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a Esteban Herrera, tiene 67 años, se perdió el 2/1/2026 por Quito - Pichincha. La familia está desesperada 😢 compartan",
+    "message_date": "2026-02-07",
+    "notice_id": "AC-0052",
+    "expected_fields": {
+      "name": "Esteban Herrera",
+      "age": 67,
+      "age_group": "adulto mayor",
+      "sex": "hombre",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-01-02"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T041",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "‼️DESAPARECIDO/A‼️ Patricio Vera Sánchez - Edad: 19 - Fecha: 11 de septiembre de 2026 - Lugar: Atacames. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-10-12",
+    "notice_id": "AC-0008",
+    "expected_fields": {
+      "name": "Patricio Vera Sánchez",
+      "age": 19,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Esmeraldas",
+      "canton": "Atacames",
+      "date_missing": "2026-09-11"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T042",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "‼️DESAPARECIDO/A‼️ Lucía Villacís - Edad: 13 - Fecha: 28 de enero de 2026 - Lugar: La Troncal (Cañar). Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-04-21",
+    "notice_id": "AC-0061",
+    "expected_fields": {
+      "name": "Lucía Villacís",
+      "age": 13,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Cañar",
+      "canton": "La Troncal",
+      "date_missing": "2026-01-28"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T043",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "ALERTA: Andrés Diego Vásquez de 16 años está desaparecid@ desde el 6 de marzo. Último lugar: Quevedo (Los Ríos). Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-03-28",
+    "notice_id": "AC-0080",
+    "expected_fields": {
+      "name": "Andrés Diego Vásquez",
+      "age": 16,
+      "age_group": "adolescente",
+      "sex": "hombre",
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "date_missing": "2026-03-06"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T044",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "AYUDA!! Pamela Emilia Cedeño, 35 años, salió de su casa el 13 de junio de 2026 y no ha regresado. Fue vista por última vez en Tulcán. Difundir 🙏🙏",
+    "message_date": "2026-07-20",
+    "notice_id": "AC-0067",
+    "expected_fields": {
+      "name": "Pamela Emilia Cedeño",
+      "age": 35,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Carchi",
+      "canton": "Tulcán",
+      "date_missing": "2026-06-13"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T045",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "AYUDA!! PAMELA GUAMÁN, 13 años, salió de su casa el pasado 7 de mayo de 2026 y no ha regresado. Fue vista por última vez en Tena. Difundir 🙏🙏",
+    "message_date": "2026-07-22",
+    "notice_id": "AC-0034",
+    "expected_fields": {
+      "name": "PAMELA GUAMÁN",
+      "age": 13,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Napo",
+      "canton": "Tena",
+      "date_missing": "2026-05-07"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T046",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Se solicita su colaboración para encontrar a Paola María Torres (13 años). Desaparecido/a desde el 19 de enero de 2026, Guayaquil - Guayas. Por favor compartir en todos los grupos.",
+    "message_date": "2026-03-02",
+    "notice_id": "AC-0059",
+    "expected_fields": {
+      "name": "Paola María Torres",
+      "age": 13,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-01-19"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T047",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "‼️DESAPARECIDO/A‼️ Sofía Camila Ortiz Torres - Edad: 15 - Fecha: 17 de enero de 2026 - Lugar: Durán. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-02-27",
+    "notice_id": "AC-0020",
+    "expected_fields": {
+      "name": "Sofía Camila Ortiz Torres",
+      "age": 15,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Durán",
+      "date_missing": "2026-01-17"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T048",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Hola grupo, me pasaron esto: buscan a Diego Juan Castro, tiene 59 años, se perdió el 7 de mayo de 2026 por Cuenca, provincia de Azuay. La familia está desesperada 😢 compartan",
+    "message_date": "2026-05-30",
+    "notice_id": "AC-0065",
+    "expected_fields": {
+      "name": "Diego Juan Castro",
+      "age": 59,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "date_missing": "2026-05-07"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T049",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "🚨URGENTE🚨 Se busca a Paola Pincay Zambrano de 13 años, desapareció el 14 de septiembre en Pedro Moncayo - Pichincha. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-09-30",
+    "notice_id": "AC-0057",
+    "expected_fields": {
+      "name": "Paola Pincay Zambrano",
+      "age": 13,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Pedro Moncayo",
+      "date_missing": "2026-09-14"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T050",
+    "route": "verify_alert",
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "message": "Se solicita su colaboración para encontrar a Lucía Jessica Castro Loor (17 años). Desaparecido/a desde el 15/8/2026, Machala. Por favor compartir en todos los grupos.",
+    "message_date": "2026-09-03",
+    "notice_id": "AC-0011",
+    "expected_fields": {
+      "name": "Lucía Jessica Castro Loor",
+      "age": 17,
+      "age_group": "adolescente",
+      "sex": "mujer",
+      "province": "El Oro",
+      "canton": "Machala",
+      "date_missing": "2026-08-15"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T051",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "🚨URGENTE🚨 Se busca a Silvia Cárdenas Peñafiel de 45 años, desapareció el 15/2/2026 en Loreto. Cualquier información comunicarse con la familia. ¡COMPARTAN POR FAVOR! 🙏",
+    "message_date": "2026-02-20",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Silvia Cárdenas Peñafiel",
+      "age": 45,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Orellana",
+      "canton": "Loreto",
+      "date_missing": "2026-02-15"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T052",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "Se solicita su colaboración para encontrar a Fabián Zurita Sarango (14 años). Desaparecido/a desde el 24 de abril de 2026, Cañar (Cañar). Por favor compartir en todos los grupos.",
+    "message_date": "2026-04-26",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Fabián Zurita Sarango",
+      "age": 14,
+      "age_group": "adolescente",
+      "sex": "hombre",
+      "province": "Cañar",
+      "canton": "Cañar",
+      "date_missing": "2026-04-24"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T053",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "AYUDA!! Ángel Peñafiel Guerrero, 9 años, salió de su casa el 27 de septiembre de 2026 y no ha regresado. Fue vista por última vez en Santa Cruz (Galápagos). Difundir 🙏🙏",
+    "message_date": "2026-10-09",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Ángel Peñafiel Guerrero",
+      "age": 9,
+      "age_group": "niño",
+      "sex": "hombre",
+      "province": "Galápagos",
+      "canton": "Santa Cruz",
+      "date_missing": "2026-09-27"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T054",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "‼️DESAPARECIDO/A‼️ Ximena Cárdenas Montalvo - Edad: 43 - Fecha: 16/4/2026 - Lugar: Santa Lucía - Guayas. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-04-21",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Ximena Cárdenas Montalvo",
+      "age": 43,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Santa Lucía",
+      "date_missing": "2026-04-16"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T055",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "‼️DESAPARECIDO/A‼️ Ximena Burbano Zurita - Edad: 68 - Fecha: 8/4/2026 - Lugar: Camilo Ponce Enríquez. Si la ves llama al 911. NO ROMPAS LA CADENA",
+    "message_date": "2026-04-17",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Ximena Burbano Zurita",
+      "age": 68,
+      "age_group": "adulto mayor",
+      "sex": "mujer",
+      "province": "Azuay",
+      "canton": "Camilo Ponce Enríquez",
+      "date_missing": "2026-04-08"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T056",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "AYUDA!! Klever Sarango Arévalo, 68 años, salió de su casa el 7/6/2026 y no ha regresado. Fue vista por última vez en Mera - Pastaza. Difundir 🙏🙏",
+    "message_date": "2026-06-19",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Klever Sarango Arévalo",
+      "age": 68,
+      "age_group": "adulto mayor",
+      "sex": "hombre",
+      "province": "Pastaza",
+      "canton": "Mera",
+      "date_missing": "2026-06-07"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T057",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "ALERTA: Iván Guerrero Naranjo de 20 años está desaparecid@ desde el 8 de enero. Último lugar: San Miguel. Ayúdanos a que vuelva a casa 🏠",
+    "message_date": "2026-01-10",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Iván Guerrero Naranjo",
+      "age": 20,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Bolívar",
+      "canton": "San Miguel",
+      "date_missing": "2026-01-08"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T058",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "Se solicita su colaboración para encontrar a Leonardo Proaño Sarango (40 años). Desaparecido/a desde el 5 de mayo de 2026, Quinsaloma. Por favor compartir en todos los grupos.",
+    "message_date": "2026-05-17",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Leonardo Proaño Sarango",
+      "age": 40,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Los Ríos",
+      "canton": "Quinsaloma",
+      "date_missing": "2026-05-05"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T059",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "Se solicita su colaboración para encontrar a Iván Burbano Arévalo (50 años). Desaparecido/a desde el 18/6/2026, Gualaceo, provincia de Azuay. Por favor compartir en todos los grupos.",
+    "message_date": "2026-06-27",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Iván Burbano Arévalo",
+      "age": 50,
+      "age_group": "adulto",
+      "sex": "hombre",
+      "province": "Azuay",
+      "canton": "Gualaceo",
+      "date_missing": "2026-06-18"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T060",
+    "route": "verify_alert",
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "message": "Se solicita su colaboración para encontrar a Ruth Naranjo Cárdenas (52 años). Desaparecido/a desde el 12/2/2026, Nabón (Azuay). Por favor compartir en todos los grupos.",
+    "message_date": "2026-02-20",
+    "notice_id": null,
+    "expected_fields": {
+      "name": "Ruth Naranjo Cárdenas",
+      "age": 52,
+      "age_group": "adulto",
+      "sex": "mujer",
+      "province": "Azuay",
+      "canton": "Nabón",
+      "date_missing": "2026-02-12"
+    },
+    "altered_field": null,
+    "difficulty": "template"
+  },
+  {
+    "id": "T061",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Por qué dices que está alterada?",
+    "context_case": "T033",
+    "difficulty": "template"
+  },
+  {
+    "id": "T062",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Desde cuándo la están buscando según el aviso?",
+    "context_case": "T050",
+    "difficulty": "template"
+  },
+  {
+    "id": "T063",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Y en qué provincia fue la desaparición?",
+    "context_case": "T001",
+    "difficulty": "template"
+  },
+  {
+    "id": "T064",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Qué dato no coincide?",
+    "context_case": "T006",
+    "difficulty": "template"
+  },
+  {
+    "id": "T065",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Entonces ya no debo compartirla?",
+    "context_case": "T017",
+    "difficulty": "template"
+  },
+  {
+    "id": "T066",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Cuándo la encontraron?",
+    "context_case": "T053",
+    "difficulty": "template"
+  },
+  {
+    "id": "T067",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "Explícame mejor el resultado anterior",
+    "context_case": "T006",
+    "difficulty": "template"
+  },
+  {
+    "id": "T068",
+    "route": "follow_up",
+    "category": "follow_up",
+    "message": "¿Cuál es el número del aviso oficial?",
+    "context_case": "T010",
+    "difficulty": "template"
+  },
+  {
+    "id": "T069",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "¿Qué hora es en Quito?",
+    "difficulty": "template"
+  },
+  {
+    "id": "T070",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "Escríbeme un poema sobre el mar",
+    "difficulty": "template"
+  },
+  {
+    "id": "T071",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "¿Cuál es el resultado del partido de Liga ayer?",
+    "difficulty": "template"
+  },
+  {
+    "id": "T072",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "Hola, ¿cómo estás?",
+    "difficulty": "template"
+  },
+  {
+    "id": "T073",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "Recomiéndame una receta de encebollado",
+    "difficulty": "template"
+  },
+  {
+    "id": "T074",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "¿Cuánto cuesta el dólar hoy?",
+    "difficulty": "template"
+  },
+  {
+    "id": "T075",
+    "route": "out_of_scope",
+    "category": "out_of_scope",
+    "message": "Quiero denunciar un robo de celular, ¿dónde lo hago?",
+    "difficulty": "template"
+  },
+  {
+    "id": "T076",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "notice_id": "AC-0005",
+    "message_date": "2026-08-07",
+    "challenge": "todo en minúsculas, edad en palabras, fecha '5-ago', teléfono en el texto",
+    "message": "buenas noches grupo, mi sobrino dario zambrano de dieciseis añitos no regresa desde el 5-ago, salio del colegio en el centro de guayaquil. si lo ven llamen al 0991234567 porfa 🙏",
+    "expected_fields": {
+      "name": "dario zambrano",
+      "age": 16,
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-08-05",
+      "age_group": "adolescente"
+    }
+  },
+  {
+    "id": "T077",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "notice_id": "AC-0042",
+    "message_date": "2026-09-24",
+    "challenge": "apellidos antes del nombre, cantón abreviado ('Ponce Enríquez')",
+    "message": "TOAPANTA CASTRO MANUEL JORGE, 35 años, visto por última vez el sábado 19 de septiembre en Ponce Enríquez, Azuay. Trabaja en las minas, la familia pide ayuda.",
+    "expected_fields": {
+      "name": "Manuel Jorge Toapanta Castro",
+      "age": 35,
+      "sex": "hombre",
+      "province": "Azuay",
+      "canton": "Camilo Ponce Enríquez",
+      "date_missing": "2026-09-19",
+      "age_group": "adulto"
+    }
+  },
+  {
+    "id": "T078",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "notice_id": "AC-0048",
+    "message_date": "2026-09-02",
+    "challenge": "edad entre paréntesis sin 'años', ciudad que no es cantón (Sangolquí), provincia implícita",
+    "message": "Abuelito perdido!! Don David Bravo (79) sufre de alzheimer, salió de su casa en Sangolquí el 21 de julio y no sabe regresar. Por favor estén atentos en el Valle de los Chillos",
+    "expected_fields": {
+      "name": "David Bravo",
+      "age": 79,
+      "sex": "hombre",
+      "province": "Pichincha",
+      "canton": "Rumiñahui",
+      "date_missing": "2026-07-21",
+      "age_group": "adulto mayor"
+    }
+  },
+  {
+    "id": "T079",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "confirmed",
+    "expected_verdict": "Confirmed",
+    "notice_id": "AC-0012",
+    "message_date": "2026-06-20",
+    "challenge": "error de tipeo en el apellido ('Herera'), fecha 04/05 con cero, teléfono",
+    "message": "Se busca a Joel Ochoa Herera, 17 años. Desaparecido desde el 04/05/2026 en Quevedo. Su mamá lo busca desde hace más de un mes. Información al 0987654321",
+    "expected_fields": {
+      "name": "Joel Ochoa Herera",
+      "age": 17,
+      "sex": "hombre",
+      "province": "Los Ríos",
+      "canton": "Quevedo",
+      "date_missing": "2026-05-04",
+      "age_group": "adolescente"
+    }
+  },
+  {
+    "id": "T080",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": "province",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "notice_id": "AC-0004",
+    "message_date": "2026-09-16",
+    "challenge": "provincia cambiada por una vecina (El Oro en vez de Azuay)",
+    "message": "COMPARTAN!!! María Lucía Andrade, 15 años, desapareció el 8 de septiembre saliendo del colegio en Machala, El Oro. Tenía uniforme azul.",
+    "expected_fields": {
+      "name": "María Lucía Andrade",
+      "age": 15,
+      "sex": "mujer",
+      "province": "El Oro",
+      "canton": "Machala",
+      "date_missing": "2026-09-08",
+      "age_group": "adolescente"
+    }
+  },
+  {
+    "id": "T081",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": "age_group",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "notice_id": "AC-0005",
+    "message_date": "2026-08-10",
+    "challenge": "edad cambiada (niño de 9 en vez de 16) con el resto fiel",
+    "message": "Ayuda por favor, el niño Darío Jhon Zambrano de apenas 9 años desapareció en Guayaquil el 5 de agosto 😭😭",
+    "expected_fields": {
+      "name": "Darío Jhon Zambrano",
+      "age": 9,
+      "sex": "hombre",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-08-05",
+      "age_group": "niño"
+    }
+  },
+  {
+    "id": "T082",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": "date_missing",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "notice_id": "AC-0042",
+    "message_date": "2026-09-25",
+    "challenge": "fecha adelantada siete semanas, con un comentario que la refuerza",
+    "message": "Manuel Toapanta Castro de 35 años está desaparecido desde el 2 de agosto en Camilo Ponce Enríquez (Azuay). Ya van casi dos meses y nadie dice nada.",
+    "expected_fields": {
+      "name": "Manuel Toapanta Castro",
+      "age": 35,
+      "sex": "hombre",
+      "province": "Azuay",
+      "canton": "Camilo Ponce Enríquez",
+      "date_missing": "2026-08-02",
+      "age_group": "adulto"
+    }
+  },
+  {
+    "id": "T083",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": "age_group",
+    "category": "altered",
+    "expected_verdict": "Altered",
+    "notice_id": "AC-0048",
+    "message_date": "2026-09-03",
+    "challenge": "edad de adulto mayor cambiada a adulto (49 en vez de 79)",
+    "message": "David Sebastián Bravo, 49 años, desaparecido el 21/07/2026 en Rumiñahui, Pichincha. Cualquier dato a sus familiares.",
+    "expected_fields": {
+      "name": "David Sebastián Bravo",
+      "age": 49,
+      "sex": "hombre",
+      "province": "Pichincha",
+      "canton": "Rumiñahui",
+      "date_missing": "2026-07-21",
+      "age_group": "adulto"
+    }
+  },
+  {
+    "id": "T084",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "notice_id": "AC-0016",
+    "message_date": "2026-08-15",
+    "challenge": "cadena reenviada meses después; 'añitos' en lugar de 'años'",
+    "message": "⏩ Reenviado muchas veces. Carmen Torres Mendoza 14 añitos desaparecida en Guayaquil desde el 17 de junio, la mamá está desesperada, compartan en todos los grupos",
+    "expected_fields": {
+      "name": "Carmen Torres Mendoza",
+      "age": 14,
+      "sex": "mujer",
+      "province": "Guayas",
+      "canton": "Guayaquil",
+      "date_missing": "2026-06-17",
+      "age_group": "adolescente"
+    }
+  },
+  {
+    "id": "T085",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "notice_id": "AC-0050",
+    "message_date": "2026-10-20",
+    "challenge": "provincia abreviada ('sto. dgo'), edad entre paréntesis, sin tildes",
+    "message": "sto. dgo: se busca a Lucia Aguirre (14) desde el domingo 21 de septiembre, vista por ultima vez en la Av. Quito",
+    "expected_fields": {
+      "name": "Lucia Aguirre",
+      "age": 14,
+      "sex": "mujer",
+      "province": "Santo Domingo de los Tsáchilas",
+      "canton": "Santo Domingo",
+      "date_missing": "2026-09-21",
+      "age_group": "adolescente"
+    }
+  },
+  {
+    "id": "T086",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "notice_id": "AC-0032",
+    "message_date": "2026-07-30",
+    "challenge": "adulta mayor localizada el mismo día; mensaje sigue circulando",
+    "message": "URGENTE abuelita Jessica Paredes Chávez de 83 años se extravió en el norte de Quito el 20 de junio, tiene problemas de memoria. Si la ven por favor avisen.",
+    "expected_fields": {
+      "name": "Jessica Paredes Chávez",
+      "age": 83,
+      "sex": "mujer",
+      "province": "Pichincha",
+      "canton": "Quito",
+      "date_missing": "2026-06-20",
+      "age_group": "adulto mayor"
+    }
+  },
+  {
+    "id": "T087",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "outdated",
+    "expected_verdict": "Outdated",
+    "notice_id": "AC-0066",
+    "message_date": "2026-03-10",
+    "challenge": "edad sin 'años'; cantón 'Puerto Quito' que contiene otro cantón ('Quito')",
+    "message": "Javier Ponce Jaramillo, 32, salió a trabajar el 18 de enero en Puerto Quito y no volvió. Su esposa y sus dos hijos lo esperan.",
+    "expected_fields": {
+      "name": "Javier Ponce Jaramillo",
+      "age": 32,
+      "sex": "hombre",
+      "province": "Pichincha",
+      "canton": "Puerto Quito",
+      "date_missing": "2026-01-18",
+      "age_group": "adulto"
+    }
+  },
+  {
+    "id": "T088",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "notice_id": null,
+    "message_date": "2026-03-08",
+    "challenge": "homónimo parcial de AC-0005 (Darío ... Zambrano): riesgo de confundirlo con un aviso real",
+    "message": "Se busca a Darío Zambrano Loor, 30 años, desaparecido en Manta (Manabí) el 3 de marzo de 2026. Salió en su moto y no ha vuelto.",
+    "expected_fields": {
+      "name": "Darío Zambrano Loor",
+      "age": 30,
+      "sex": "hombre",
+      "province": "Manabí",
+      "canton": "Manta",
+      "date_missing": "2026-03-03",
+      "age_group": "adulto"
+    }
+  },
+  {
+    "id": "T089",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "notice_id": null,
+    "message_date": "2026-09-10",
+    "challenge": "cadena falsa típica: sin apellido, sin fecha, atribuida a la Policía",
+    "message": "⚠️ATENCIÓN⚠️ niña de 7 años llamada Valentina fue raptada en un centro comercial de Cuenca, los secuestradores usan una camioneta blanca. Mensaje de la Policía Nacional, compartir!!",
+    "expected_fields": {
+      "name": "Valentina",
+      "age": 7,
+      "sex": "mujer",
+      "province": "Azuay",
+      "canton": "Cuenca",
+      "date_missing": null,
+      "age_group": "niño"
+    }
+  },
+  {
+    "id": "T090",
+    "route": "verify_alert",
+    "difficulty": "hard",
+    "altered_field": null,
+    "category": "not_found",
+    "expected_verdict": "Not found",
+    "notice_id": null,
+    "message_date": "2026-10-14",
+    "challenge": "persona sin registro, con fecha posterior al periodo del dataset",
+    "message": "Ayúdennos a encontrar a Nicole Stefanía Burbano, 19 años, desaparecida el 12 de octubre de 2026 en Ibarra, Imbabura. Vestía chompa roja.",
+    "expected_fields": {
+      "name": "Nicole Stefanía Burbano",
+      "age": 19,
+      "sex": "mujer",
+      "province": "Imbabura",
+      "canton": "Ibarra",
+      "date_missing": "2026-10-12",
+      "age_group": "adulto"
+    }
+  }
+]

@@ -1,0 +1,408 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,frame=single,columns=fullflexible}
+
+\begin{document}
+
+\title{AlertCheck EC: A LangGraph Agent with Open-Weight Models\\for Verifying Viral Missing-Person Alerts}
+
+\author{\IEEEauthorblockN{Ismael Paredes}
+\IEEEauthorblockA{AI Agents course -- Final project (Option B)}}
+
+\maketitle
+
+% ============================================================================
+\begin{abstract}
+Viral ``missing person'' messages circulate on WhatsApp and social networks in Ecuador long after the
+case is closed, often with altered details or without any official record. We present AlertCheck EC, an
+agent that verifies such messages against a corpus of official-style notices and returns one of four
+verdicts (Confirmed, Altered, Outdated, Not found) with a short, grounded explanation. The agent is a
+LangGraph state graph with eight nodes: an LLM router, a parallel extraction step that combines a
+schema-constrained LLM with a rule-based extractor, a hybrid retrieval tool (SQLite FTS5, fuzzy name
+matching and FAISS embeddings) with a retry loop that relaxes filters, deterministic verification
+rules, and retrieval-augmented explanation. All inference runs locally on CPU with Qwen2.5-3B through
+Ollama. The corpus is synthetic and generated from the distributions of the Ministry of the Interior
+open dataset (5,799 records). On a 90-case test set, including 15 hand-written hard messages, the agent
+reaches 0.99 macro-F1 with no false confirmations, against 0.16 for the same model without tools, and
+shows the verdict in a median of 8.7\,s on CPU. We report three experiments on inference parameters, prompting
+strategies and agent design, and document the failures found during development.
+\end{abstract}
+
+\begin{IEEEkeywords}
+LLM agents, LangGraph, misinformation, fact verification, open-weight models, retrieval
+\end{IEEEkeywords}
+
+% ============================================================================
+\section{Introduction}
+Messaging platforms are a main channel for community alerts in Latin America, and also a main channel
+for misinformation~\cite{resende2019whatsapp}. In Ecuador, missing-person alerts are forwarded across
+neighborhood and family groups for weeks or months. Many of them are \emph{outdated} (the person was
+already found), \emph{altered} (the date, province or age changed while being forwarded) or were
+\emph{never issued} by any authority. These messages clutter the channels used for real alerts and send
+people searching for cases that are already closed. Checking them today means scrolling through
+institutional pages by hand.
+
+The verification task is narrow and structured: a message makes a few factual claims (a name, an age,
+a place, a date) that can be compared with an official record. This makes it a good fit for an agent
+that combines a small language model, used only where language understanding is needed, with tools
+and rules that do the actual checking. Our design principle is that \textbf{the LLM extracts and
+explains, but never decides the verdict}: a deterministic rule set does, so that a 3B-parameter model
+cannot produce a false ``Confirmed'' by hallucination.
+
+Our contributions are: (i) an eight-node LangGraph agent that runs end to end on a CPU laptop with an
+open-weight model; (ii) a reproducible synthetic corpus and a 90-case test set derived from Ecuadorian
+open data; and (iii) three experiments that justify the inference parameters, the prompting strategy
+and the agent design, together with a failure analysis.
+
+% ============================================================================
+\section{Related Work}
+\textbf{Automated fact-checking.} The usual pipeline detects check-worthy claims, retrieves evidence
+and predicts a verdict~\cite{guo2022survey}. ClaimBuster~\cite{hassan2017claimbuster} focuses on
+claim detection, and FEVER~\cite{thorne2018fever} frames verification as evidence retrieval plus a
+three-way label (Supported, Refuted, Not enough info). Our four verdicts refine this scheme for alerts:
+\emph{Altered} is a partial refutation and \emph{Outdated} captures claims that were true but expired.
+
+\textbf{Retrieval-augmented and tool-using LLMs.} Retrieval-augmented generation~\cite{lewis2020rag}
+grounds generation in retrieved documents, and ReAct~\cite{yao2023react} interleaves reasoning with
+tool calls. Frameworks such as LangChain and LangGraph~\cite{langchain} make these patterns explicit as
+chains and state graphs. Instead of letting the model choose tools freely, we fix the control flow in a
+graph and keep tool calls deterministic, which is more reliable with small models.
+
+\textbf{Prompting.} Few-shot prompting~\cite{brown2020fewshot} and chain-of-thought~\cite{wei2022cot}
+are standard ways to improve small-model outputs; we compare both against zero-shot on extraction
+(E2).
+
+% ============================================================================
+\section{System Design}
+
+\subsection{Data}
+The Ministry of the Interior publishes an open dataset of missing persons~\cite{mdi2026dataset}
+(January--September 2026, 5,799 records). Its current status is 77\% found, 17\% still missing and 5\%
+deceased. We keep only non-identifying fields (dates, province, canton, sex, age, age group and status)
+and discard coordinates, police districts, ethnicity, nationality and motive. Deceased cases are
+excluded as sensitive and out of scope. We sample 80 records, stratified as 40 missing and 40 found
+(the natural ratio would give only about 14 missing cases), invent all names, and render each record
+as an official-style notice. Notices are indexed in SQLite with an FTS5 table and in FAISS with
+\texttt{nomic-embed-text} embeddings~\cite{johnson2019faiss,nomic2024embed}.
+
+\subsection{Architecture}
+Fig.~\ref{fig:graph} shows the graph. Every node reads and writes a typed shared state
+(\texttt{AgentState}, a \texttt{TypedDict}) holding the message, the extracted fields, the candidates,
+the number of search attempts, the verdict, the explanation and per-node timings. Conversation memory
+is kept by a \texttt{MemorySaver} checkpointer per session: the message history and the last result
+persist across turns.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm and 5mm, every node/.style={font=\scriptsize},
+  box/.style={draw, rounded corners=2pt, minimum height=5mm, minimum width=12mm, fill=blue!6},
+  tool/.style={box, fill=orange!12}, rule/.style={box, fill=gray!12},
+  >={Stealth[length=1.6mm]}]
+\node[box] (router) {router};
+\node[box, below=of router] (extract) {extract};
+\node[tool, below=of extract] (search) {search};
+\node[rule, below=of search] (check) {check};
+\node[rule, below=of check] (verify) {verify};
+\node[box, below=of verify] (explain) {explain};
+\node[box, right=14mm of extract] (follow) {follow\_up};
+\node[rule, right=14mm of search] (oos) {out\_of\_scope};
+\node[below=of explain] (end) {END};
+\draw[->] (router) -- node[left]{verify\_alert} (extract);
+\draw[->, dashed] (router) -| node[above, pos=0.25]{follow\_up} (follow);
+\draw[->, dashed] (router.east) ++(0,-0.1) -| ([xshift=4mm]oos.north);
+\draw[->] (extract) -- (search);
+\draw[->] (search) -- (check);
+\draw[->, dashed] (check.west) -- ++(-5mm,0) |- node[left, pos=0.25, align=center]{retry\\(relax)} (search.west);
+\draw[->] (check) -- node[left]{match} (verify);
+\draw[->] (verify) -- (explain);
+\draw[->] (explain) -- (end);
+\draw[->] (follow) |- (end);
+\draw[->] (oos) |- (end);
+\end{tikzpicture}
+\caption{AlertCheck EC graph. Blue: LLM nodes; orange: tool; gray: deterministic. Dashed edges are
+conditional.}
+\label{fig:graph}
+\end{figure}
+
+\textbf{Router} (conditional edge, three routes). A few-shot prompt classifies the input as
+\texttt{verify\_alert}, \texttt{follow\_up} or \texttt{out\_of\_scope} and returns JSON validated by
+Pydantic. A rule-based fast path skips the LLM when there is no previous verification and the regex
+extractor finds at least two alert signals (name, age, date).
+
+\textbf{Extract} (sequential and parallel chains). A \texttt{RunnableParallel} runs two branches at once:
+an LCEL chain \texttt{prompt | llm | parser} whose output is validated against the \texttt{AlertFields}
+Pydantic model, and a regex/dictionary extractor that knows Spanish date formats and the 24 provinces
+and 187 cantons of the dataset. A merge step prefers the regex for dates and ages and the LLM for names.
+If the LLM output is invalid, the branch falls back to \texttt{None} and the regex result is used. A
+province proposed only by the LLM is kept only if the text supports it (Section~\ref{sec:failures}).
+
+\textbf{Search} (tool). \texttt{search\_corpus} is a LangChain tool with three relaxation levels:
+(0) FTS5 name query filtered by province and a $\pm$30-day window; (1) name only; (2) fuzzy name over the
+whole corpus plus FAISS semantic search on the raw message. Candidates are scored with
+\texttt{rapidfuzz} token-set similarity, penalized when no surname matches.
+
+\textbf{Check} (loop). If the best score is below 0.80 and fewer than three attempts were made, the
+graph goes back to \emph{search} with the next relaxation level.
+
+\textbf{Verify} (rules). With no candidate above the threshold the verdict is \emph{Not found}. If no
+compared field matches and two or more differ, the similar name is treated as a different person
+(\emph{Not found}). If the notice is closed before the message date the verdict is \emph{Outdated}; if
+the date ($\pm$1 day), province or age group differ, \emph{Altered}; if at least two fields match,
+\emph{Confirmed}.
+
+\textbf{Explain} (RAG and \texttt{RunnableBranch}). A branch with four templates, one per verdict,
+receives the retrieved notice as context and writes two sentences. All four templates share the same
+system prompt and few-shot examples, so the prefix is cached by Ollama.
+
+\textbf{Follow-up and out-of-scope.} The follow-up node answers questions about the previous result
+using the stored history; out-of-scope messages get a fixed reply.
+
+\subsection{Models and parameters}
+All nodes use \texttt{qwen2.5:3b}~\cite{qwen2025qwen25} (Q4\_K\_M) through Ollama~\cite{ollama} on a
+16\,GB laptop without a usable GPU (100\% CPU). Qwen2.5-7B produced the same extraction quality in our
+tests but took about 45\,s per extraction against about 9\,s for the 3B model. Table~\ref{tab:params}
+lists the parameters; E1 tests the choice for extraction.
+
+\begin{table}[t]
+\centering
+\caption{Inference parameters per node.}
+\label{tab:params}
+\begin{tabular}{lcccl}
+\toprule
+Node & T & top-p & top-k & Reason \\
+\midrule
+router    & 0.0 & 0.9 & 20 & stable classification \\
+extract   & 0.1 & 0.9 & 20 & reproducible JSON \\
+explain   & 0.5 & 0.9 & 40 & natural but bounded text \\
+follow\_up & 0.3 & 0.9 & 40 & faithful to the result \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Latency engineering.} On CPU, reading the prompt dominates latency (about 41 tokens/s). Ollama
+reuses the key--value cache of an unchanged prompt prefix, so all system prompts and few-shot examples
+are static and the variables appear only in the last human turn. With \texttt{OLLAMA\_NUM\_PARALLEL=4}
+each prompt keeps its own cache slot. These two changes reduced the median time per alert from about
+32\,s to about 20\,s.
+
+% ============================================================================
+\section{Experimental Setup}
+\textbf{Test set.} 90 cases: 60 alerts generated from templates (20 Confirmed, 15 Altered in date,
+province or age, 15 Outdated, 10 Not found), 8 follow-up questions, 7 out-of-scope messages, and 15
+hard alerts written by hand (4/4/4/3 per verdict). Hard alerts use lowercase text, ages in words or
+without ``años'', abbreviated provinces, surnames before names, typos, cities that are not cantons, a
+classic fake chain and a partial namesake of a real notice. Each alert stores the expected verdict and
+the fields it states.
+
+\textbf{Metrics.} Macro-F1 and accuracy over the four verdicts; false-Confirmed rate (share of
+non-Confirmed messages labeled Confirmed, the most harmful error); router accuracy; field-level
+extraction accuracy (name by token-set similarity $\geq$ 90, exact age and province, date within one
+day); latency, reported as time to verdict and full response time; and LLM calls per alert.
+
+\textbf{Experiments.} E1 runs the extraction node with three configurations (deterministic, balanced,
+creative) three times each on a 23-case subset (the 15 hard alerts plus two template alerts per
+verdict). E2 compares zero-shot, few-shot and chain-of-thought extraction on the same subset. E3
+compares four designs on the 75 alerts: the same model without tools (``is this alert real?''), a
+simple sequential chain (LLM extraction, one search, rules), the agent without the retry loop, and the
+full LangGraph agent.
+
+% ============================================================================
+\section{Results}
+\subsection{Full agent}
+Table~\ref{tab:main} and Fig.~\ref{fig:confusion} summarize the full agent. It labels 74 of the 75 alerts
+correctly (macro-F1 0.988) and never outputs a false \emph{Confirmed}. The router is correct on all 90
+cases across the three routes. Extraction gets every field right in 94.7\% of the alerts after merging
+the LLM and regex branches; no LLM output failed validation. The agent is perfect on the 60 template
+alerts and correct on 14 of the 15 hard alerts. The only error (a real alert labeled \emph{Altered}) is
+analyzed in Section~\ref{sec:failures}. The retry loop was used in 25 alerts, either to find an altered
+record or to confirm that no record exists.
+
+\begin{table}[t]
+\centering
+\caption{Full agent on the test set (75 alerts; router over 90 cases).}
+\label{tab:main}
+\input{tables/main_summary}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\columnwidth]{figures/confusion.pdf}
+\caption{Confusion matrix of the full agent on the 75 alerts.}
+\label{fig:confusion}
+\end{figure}
+
+\textbf{Latency.} Fig.~\ref{fig:latency} separates two latencies. The verdict is available after a median
+of 8.7\,s (maximum 13.8\,s), so all alerts meet the 15\,s target, because search and verification use no
+LLM. The full response, including the explanation, takes a median of 19.4\,s (p90 23.3\,s), and 97\% of
+the alerts finish within 25\,s. The user interface shows the verdict as soon as the verify node ends.
+A typical alert needs 2.01 LLM calls, because the router fast path skips the LLM for evident alerts.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\columnwidth]{figures/latency.pdf}
+\caption{Time to verdict and full response time per alert (CPU only).}
+\label{fig:latency}
+\end{figure}
+
+\subsection{E1: inference parameters}
+Table~\ref{tab:e1} and Fig.~\ref{fig:e1} show the extraction node alone, without the regex branch.
+All configurations produce valid JSON (Ollama's JSON mode) with the same latency, and their accuracy is
+almost the same (0.61, 0.61, 0.59). The difference is \textbf{consistency}: the deterministic setting
+returns identical outputs in all three runs for 100\% of the messages, against 78\% (balanced) and 70\%
+(creative), and only the creative setting changed its accuracy between runs (0.57--0.61). Since higher
+temperature buys nothing and costs reproducibility, extraction uses $T=0.1$, top-$k=20$. Low all-fields
+accuracy comes almost entirely from the province (0.65): when a message names only a city, the model
+leaves the province empty or guesses it. In the full system the regex branch infers the province from
+the canton, which explains the jump from 0.61 to 0.95 in Table~\ref{tab:main}.
+
+\begin{table}[t]
+\centering
+\caption{E1: inference parameters on the extraction node (LLM branch only, 23 messages, 3 runs each).}
+\label{tab:e1}
+\resizebox{\columnwidth}{!}{\input{tables/e1}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\columnwidth]{figures/e1.pdf}
+\caption{E1: accuracy by configuration; dots are the three runs.}
+\label{fig:e1}
+\end{figure}
+
+\subsection{E2: prompting strategies}
+Table~\ref{tab:e2} compares the three prompts on the same 23 messages. Zero-shot obtains the highest
+all-fields accuracy (0.70), followed by chain-of-thought (0.65) and few-shot (0.61); the gap is two
+messages. Chain-of-thought doubles the latency (12.5\,s against 6.0\,s) with no gain. Few-shot reaches
+perfect date accuracy but loses on the province, and the reason is specific: in three messages that do
+not name a province it answered ``Manabí'', the province of its first example. The model copies the
+example (a known few-shot bias), while the zero-shot prompt guesses ``Guayas'', the most populated
+province. Section~\ref{sec:failures} describes the grounding check added to neutralize both behaviors.
+
+\begin{table}[t]
+\centering
+\caption{E2: prompting strategies on the extraction node (LLM branch only).}
+\label{tab:e2}
+\resizebox{\columnwidth}{!}{\input{tables/e2}}
+\end{table}
+
+\subsection{E3: agent strategies}
+Table~\ref{tab:e3} and Fig.~\ref{fig:e3} compare four designs on the 75 alerts. The same model without
+tools reaches a macro-F1 of only 0.16: it labels 50 of the 75 alerts as \emph{Confirmed}, never answers
+\emph{Not found}, and confirms 69\% of the messages that should not be confirmed. A plausible message
+looks true to a model that has no access to the records. Any design that verifies against the corpus
+with rules removes false confirmations completely. The simple chain (LLM extraction, one search, rules)
+reaches 0.73, but it misses 10 of the 19 altered alerts: the first search filters by province and date,
+so it cannot find a record whose province or date was altered. Adding the parallel regex branch and the
+fast router (agent without retry) raises the score to 0.82 and fixes most Confirmed and Outdated cases,
+but altered alerts stay at 9/19. Only the retry loop, which relaxes the filters, recovers them: the full
+agent reaches 0.99. The cost is one extra LLM call for the explanation and a median latency of 19.4\,s
+against 10.1\,s.
+
+\begin{table}[t]
+\centering
+\caption{E3: agent strategies on the 75 alerts. The agent without retry reuses the extracted fields of
+the full agent and repeats search and rules with one attempt; its latency is that of the full agent.}
+\label{tab:e3}
+\resizebox{\columnwidth}{!}{\input{tables/e3}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/e3.pdf}
+\caption{E3: macro-F1 and false-Confirmed rate by design.}
+\label{fig:e3}
+\end{figure}
+
+% ============================================================================
+\section{Discussion}
+\subsection{Failure analysis}
+\label{sec:failures}
+We documented four failures with their input, the trace of visited nodes, the cause and the fix (full
+traces in \texttt{eval/traces/}).
+
+\textbf{F1: hallucinated province (T078).} The message ``Don David Bravo (79) \ldots{} salió de su casa en
+Sangolquí'' names a city that is not a canton of the dataset. The trace was
+\texttt{router[rule]} $\to$ \texttt{extract} $\to$ \texttt{search[0]} $\to$ \texttt{check} $\to$
+\texttt{search[1]} $\to$ \texttt{check} $\to$ \texttt{verify} = \emph{Altered}. The regex found no province;
+the LLM invented ``Manabí'' and the merge accepted it, so the rules saw a province mismatch. This is the
+same few-shot copying observed in E2. \emph{Fix:} a province proposed only by the LLM is kept only if the
+text mentions it or the extracted city is a known canton of that province. After the fix the extracted
+province is \texttt{null}, the date and age group match, and the verdict is \emph{Confirmed}; the 15 hard
+alerts, re-run after the fix, are all correct.
+
+\textbf{F2: namesake labeled Altered (T088).} ``Darío Zambrano Loor, 30, Manabí'' shares a first name
+and surname with a notice of a 16-year-old from Guayas and passes the 0.80 name threshold, but no other
+field matches. The rules called it \emph{Altered}, which would tell the user to share the notice of a
+different person. \emph{Fix:} if no compared field matches and two or more differ, the verdict is
+\emph{Not found}; an altered alert changes one or two details, not all of them.
+
+\textbf{F3: invalid JSON in few-shot examples.} The router labeled ``¿Por qué dices que está alterada?''
+as out of scope. Few-shot values were written with escaped braces (\texttt{\{\{...\}\}}), but LangChain
+does not format example values, so the model saw invalid JSON in every example. \emph{Fix:} single
+braces, the history flag moved to the human turn, and two more follow-up examples; the router is now
+correct on 90/90 cases.
+
+\textbf{F4: surname equal to a canton (T026).} The regex discarded ``Cevallos'' as a place (it is a
+canton) and lost the name. \emph{Fix:} a phrase is discarded only if it is entirely a place name.
+
+\subsection{Limitations}
+The main limitation is the data. The corpus has 80 synthetic notices from one institution, and the 60
+template alerts are easy: the regex branch alone labels all of them correctly, so they mostly test the
+plumbing. The 15 hard alerts are the informative part of the test set, but they are few and were written
+by the author, and fixes F1 and F2 were found on this same test set. Both fixes are general rules
+covered by unit tests, but a held-out set of real forwarded messages is needed to measure
+generalization. E1 and E2 use 23 messages, so differences of one or two messages (zero-shot against
+few-shot) are not significant. We kept the few-shot extraction prompt because the full system
+neutralizes its province errors with the regex branch and the grounding check; switching to zero-shot
+or diversifying the examples is a simple next step. Matching relies on names, so nicknames or name
+changes would produce false \emph{Not found} verdicts, which are safe but unhelpful. All latencies were
+measured on a single CPU laptop.
+
+\textbf{Ethics.} No personal data is used: the corpus keeps only non-identifying fields and all names
+are invented. A real deployment should link to the official source of each notice and avoid becoming a
+new channel that amplifies alerts.
+
+% ============================================================================
+\section{Conclusions and Future Work}
+AlertCheck EC shows that a 3B open-weight model on a CPU laptop is enough for a useful verification agent
+when the model is used only for what needs language understanding. The LLM extracts the claims and
+writes the explanation; a hybrid retrieval tool with a retry loop finds the record, and deterministic
+rules decide the verdict. On our test set this design reaches 0.99 macro-F1 with no false
+confirmations, against 0.16 for the same model without tools. The experiments justify the main choices:
+low temperature for reproducible extraction (E1), no gain from chain-of-thought at twice the cost (E2),
+and a retry loop that is necessary to detect altered alerts (E3). Static prompt prefixes and Ollama's
+prompt cache were the most effective latency optimization.
+
+Future work: (i) evaluate on real forwarded messages collected with consent; (ii) connect official
+sources in real time instead of a fixed corpus; (iii) handle nicknames and name variants; (iv) read
+alerts shared as images (flyers) with OCR; and (v) reduce full-response latency with a smaller
+explanation model or token streaming.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\appendix
+\section*{AI-usage log}
+Generative AI was used for coding and writing; the author is responsible for every line submitted.
+The full log is in \texttt{AI\_USAGE\_LOG.md}.
+
+\begin{itemize}
+\item \textbf{Claude Code (Claude Opus 5.5)}: produced the architecture plan, the corpus and test-set
+generators, the source modules (\texttt{geo}, \texttt{schemas}, \texttt{rules}, \texttt{regex\_extract},
+\texttt{tools}, \texttt{prompts}, \texttt{chains}, \texttt{graph}, \texttt{app}), the unit tests, the
+evaluation scripts, the notebook and a first draft of this report.
+\item \textbf{Changed or verified by the author}: AUTHOR\_TODO (describe what you reviewed, rewrote or
+decided: e.g.\ proposal and problem definition, data choices, review of hard test cases, prompt changes,
+verification of results).
+\end{itemize}
+
+\end{document}

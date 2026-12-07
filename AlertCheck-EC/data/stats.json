@@ -1,0 +1,50 @@
+{
+  "source": "Ministerio del Interior – Personas desaparecidas (ene–sep 2026), CC BY",
+  "records": 5799,
+  "situation": {
+    "ENCONTRADO": 4481,
+    "DESAPARECIDO": 1013,
+    "FALLECIDO": 305
+  },
+  "age_group": {
+    "adolescente": 2827,
+    "adulto": 2408,
+    "adulto mayor": 290,
+    "niño": 272,
+    "nan": 2
+  },
+  "sex": {
+    "mujer": 3202,
+    "hombre": 2597
+  },
+  "province": {
+    "Guayas": 1466,
+    "Pichincha": 1293,
+    "Manabí": 376,
+    "El Oro": 321,
+    "Los Ríos": 271,
+    "Azuay": 265,
+    "Chimborazo": 201,
+    "Imbabura": 194,
+    "Cotopaxi": 175,
+    "Santo Domingo de los Tsáchilas": 165,
+    "Morona Santiago": 161,
+    "Tungurahua": 144,
+    "Esmeraldas": 117,
+    "Orellana": 91,
+    "Loja": 87,
+    "Santa Elena": 74,
+    "Sucumbíos": 65,
+    "Cañar": 65,
+    "Bolívar": 59,
+    "Zamora Chinchipe": 59,
+    "Carchi": 57,
+    "Napo": 57,
+    "Pastaza": 34,
+    "Galápagos": 2
+  },
+  "date_missing_range": [
+    "2026-01-01",
+    "2026-09-30"
+  ]
+}

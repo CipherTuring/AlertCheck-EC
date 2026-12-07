@@ -1,0 +1,50 @@
+{
+  "zero_shot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 1,
+      "age": 1,
+      "province": 0.696,
+      "date": 0.957,
+      "all": 0.696
+    },
+    "latency_s": {
+      "mean": 6.28,
+      "median": 6.17,
+      "p90": 6.54,
+      "max": 8.52
+    }
+  },
+  "few_shot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.652,
+      "date": 1,
+      "all": 0.609
+    },
+    "latency_s": {
+      "mean": 5.96,
+      "median": 5.94,
+      "p90": 6.34,
+      "max": 7.82
+    }
+  },
+  "cot": {
+    "json_valid_rate": 1,
+    "field_accuracy": {
+      "name": 0.957,
+      "age": 1,
+      "province": 0.696,
+      "date": 0.957,
+      "all": 0.652
+    },
+    "latency_s": {
+      "mean": 12.52,
+      "median": 13.82,
+      "p90": 18.42,
+      "max": 21.94
+    }
+  }
+}

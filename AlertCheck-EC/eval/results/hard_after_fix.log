@@ -1,0 +1,16 @@
+T076 exp=Confirmed got=Confirmed 26.3s
+T077 exp=Confirmed got=Confirmed 22.7s
+T078 exp=Confirmed got=Confirmed 22.5s
+T079 exp=Confirmed got=Confirmed 22.0s
+T080 exp=Altered   got=Altered   23.3s
+T081 exp=Altered   got=Altered   24.5s
+T082 exp=Altered   got=Altered   28.7s
+T083 exp=Altered   got=Altered   25.0s
+T084 exp=Outdated  got=Outdated  23.8s
+T085 exp=Outdated  got=Outdated  22.8s
+T086 exp=Outdated  got=Outdated  26.3s
+T087 exp=Outdated  got=Outdated  25.5s
+T088 exp=Not found got=Not found 20.1s
+T089 exp=Not found got=Not found 21.4s
+T090 exp=Not found got=Not found 23.0s
+hard after fix: 15 / 15
